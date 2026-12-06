@@ -60,7 +60,7 @@ const graph = [
     url: SITE_URL + '/',
     logo: new URL(withBase('/icon-512.png'), SITE_URL).href,
     image: new URL(withBase('/og-default.jpg'), SITE_URL).href,
-    telephone: business.phones.office.e164,
+    telephone: business.phones.mobile.e164,
     priceRange: 'ISAA Practice Manual',
     address: {
       '@type': 'PostalAddress',
@@ -78,7 +78,6 @@ const graph = [
     ],
     contactPoint: [
       { '@type': 'ContactPoint', telephone: business.phones.mobile.e164, contactType: 'customer service', availableLanguage: ['English', 'Afrikaans'] },
-      { '@type': 'ContactPoint', telephone: business.phones.office.e164, contactType: 'office', availableLanguage: ['English', 'Afrikaans'] },
     ],
     founder: { '@id': `${SITE_URL}/#alvin-roon` },
     foundingDate: String(business.founded),
@@ -96,6 +95,7 @@ const graph = [
     name: business.architect,
     jobTitle: lang === 'en' ? 'Architect' : 'Argitek',
     worksFor: { '@id': practiceId },
+    hasCredential: business.registrations.map((r) => ({ '@type': 'EducationalOccupationalCredential', credentialCategory: 'Professional registration', name: r })),
     description:
       lang === 'en'
         ? `Architect with ${yearsInArchitecture()} years in architecture since graduating in ${business.graduated}; co-director of the ${business.consortium}.`
@@ -175,18 +175,10 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     <meta name="geo.position" content={`${business.geo.lat};${business.geo.lng}`} />
     <meta name="ICBM" content={`${business.geo.lat}, ${business.geo.lng}`} />
 
-    <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
     <link rel="icon" href={withBase('/favicon-48.png')} sizes="48x48" type="image/png" />
     <link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')} />
     <link rel="manifest" href={withBase('/site.webmanifest')} />
     <link rel="sitemap" type="application/xml" href={withBase('/sitemap.xml')} />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@100..150,300..700&family=Libre+Caslon+Condensed:ital,wght@0,400..600;1,400..600&family=Manrope:wght@300..700&display=swap"
-    />
 
     <script type="application/ld+json" set:html={jsonLd} />
     <slot name="head" />

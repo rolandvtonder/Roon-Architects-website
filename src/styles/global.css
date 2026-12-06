@@ -6,10 +6,8 @@
   the blue-teal blocks he stands on, and the red of his shirt — used once,
   as the only accent (Marlin's single-volt rule).
 
-  Type is the two references mixed:
-    Libre Caslon Condensed  display, upright + italic lines   (UPDRAFT)
-    Anybody, wide           labels, index numbers, nav        (Marlin)
-    Manrope                 reading text                      (Marlin)
+  Type: Arial throughout, at the client's request — display capitals with
+  italic lines (UPDRAFT), small tracked labels (Marlin), plain reading text.
 */
 @theme {
   --color-ink: #0b161d;
@@ -25,9 +23,10 @@
   /* Red as text on ink (5.6:1) */
   --color-red-ink: #ec6650;
 
-  --font-serif: 'Libre Caslon Condensed', 'Times New Roman', serif;
-  --font-wide: 'Anybody', system-ui, sans-serif;
-  --font-sans: 'Manrope', system-ui, sans-serif;
+  /* Alvin's brief: all lettering in Arial, except the logo itself. */
+  --font-serif: Arial, 'Helvetica Neue', Helvetica, sans-serif;
+  --font-wide: Arial, 'Helvetica Neue', Helvetica, sans-serif;
+  --font-sans: Arial, 'Helvetica Neue', Helvetica, sans-serif;
 
   --ease-silk: cubic-bezier(0.2, 0.7, 0.1, 1);
   --ease-wipe: cubic-bezier(0.76, 0, 0.24, 1);
@@ -82,8 +81,8 @@ img {
   font-family: var(--font-serif);
   font-weight: 400;
   text-transform: uppercase;
-  letter-spacing: -0.01em;
-  line-height: 0.95;
+  letter-spacing: -0.025em;
+  line-height: 0.98;
   text-wrap: balance;
 }
 .display .it,

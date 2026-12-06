@@ -17,8 +17,8 @@ const list = byCategory(cat);
 
 const hero: Record<Category, { image: ImageKey; lines: { en: { t: string; i?: boolean }[]; af: { t: string; i?: boolean }[] }; lede: { en: string; af: string }; position?: string }> = {
   residential: {
-    image: 'huis-braak-exterior',
-    lines: { en: [{ t: 'Houses' }, { t: '& villages', i: true }], af: [{ t: 'Huise' }, { t: '& dorpe', i: true }] },
+    image: 'paternoster-rocks-house-exterior',
+    lines: { en: [{ t: 'Houses from Limpopo' }, { t: 'to the Cape', i: true }], af: [{ t: 'Huise van Limpopo' }, { t: 'tot in die Kaap', i: true }] },
     lede: {
       en: 'Homes from Pretoria to the Garden Route and the West Coast — whitewash and thatch in Paternoster, steel and stone in Stellenbosch, brick and garden courtyards in the north.',
       af: 'Huise van Pretoria tot die Tuinroete en die Weskus — witkalk en grasdak in Paternoster, staal en klip in Stellenbosch, baksteen en tuinbinnehowe in die noorde.',
@@ -28,8 +28,8 @@ const hero: Record<Category, { image: ImageKey; lines: { en: { t: string; i?: bo
     image: 'royal-bafokeng-bowl',
     lines: { en: [{ t: 'Sports' }, { t: '& leisure', i: true }], af: [{ t: 'Sport' }, { t: '& ontspanning', i: true }] },
     lede: {
-      en: 'The Royal Bafokeng Sports Palace: from a pavilion beside a soccer field to a 40 000-seat stadium, two awards, and a 2010 FIFA World Cup venue.',
-      af: 'Die Royal Bafokeng-sportpaleis: van ’n paviljoen langs ’n sokkerveld tot ’n stadion met 40 000 sitplekke, twee toekennings en ’n 2010 FIFA Wêreldbeker-stadion.',
+      en: 'The Royal Bafokeng Sports Palace — starting from seating on a berm around an informal soccer field to a 45 000-seat stadium and a 2010 World Cup venue.',
+      af: 'Die Royal Bafokeng-sportpaleis — van sitplekke op ’n wal rondom ’n informele sokkerveld tot ’n stadion met 45 000 sitplekke en ’n 2010 Wêreldbeker-stadion.',
     },
   },
   commercial: {
@@ -108,5 +108,5 @@ const schema = [
   .more__link { display: grid; gap: 0.5rem; padding: clamp(2rem, 5vw, 4rem) clamp(1.25rem, 5vw, 6rem); background: var(--color-ink-2); color: #fff; transition: background-color 0.3s; }
   .more__link:hover { background: var(--color-atlantic); }
   .more__link .label { color: var(--color-red-ink); }
-  .more__link .display { font-size: clamp(2rem, 4vw, 3.4rem); }
+  .more__link .display { font-size: clamp(1.6rem, 3.2vw, 2.72rem); }
 </style>

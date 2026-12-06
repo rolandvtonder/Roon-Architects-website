@@ -12,14 +12,14 @@ const years = yearsInArchitecture();
 
 const timeline = [
   { y: '1975', t: { en: 'Alvin Roon graduates in architecture.', af: 'Alvin Roon gradueer in argitektuur.' } },
-  { y: '1980', t: { en: 'Founds his own practice, Alvin Roon Argitek, in Pretoria. Huis Welthagen and Huis Kemp follow in 1981.', af: 'Stig sy eie praktyk, Alvin Roon Argitek, in Pretoria. Huis Welthagen en Huis Kemp volg in 1981.' } },
-  { y: '1983', t: { en: 'Roon en Henkel Architects — Roodeplaat Research Laboratories, House Polley, Huis Van Schalkwyk.', af: 'Roon en Henkel Argitekte — Roodeplaat-navorsingslaboratoriums, Huis Polley, Huis Van Schalkwyk.' } },
+  { y: '1980', t: { en: 'Founds his own practice, Alvin Roon Argitek, in Pretoria; the first houses follow in 1981.', af: 'Stig sy eie praktyk, Alvin Roon Argitek, in Pretoria; die eerste huise volg in 1981.' } },
+  { y: '1983', t: { en: 'Roon en Henkel Architects — Roodeplaat Research Laboratories and houses in North West and Randjesfontein.', af: 'Roon en Henkel Argitekte — Roodeplaat-navorsingslaboratoriums en huise in Noordwes en Randjesfontein.' } },
   { y: '1987', t: { en: 'Waterston Weyer Roon Architects — the Royal Bafokeng Sports Palace, the National Cultural History Museum, Oubaai Village.', af: 'Waterston Weyer Roon Argitekte — die Royal Bafokeng-sportpaleis, die Nasionale Kultuurhistoriese Museum, Oubaai Village.' } },
   { y: '2000', t: { en: 'ISAA Award for Excellence for the Royal Bafokeng Sports Palace.', af: 'ISAA-toekenning vir Uitnemendheid vir die Royal Bafokeng-sportpaleis.' } },
   { y: '2003', t: { en: 'IAKS Award (Germany) — Exemplary Sports and Leisure Facility.', af: 'IAKS-toekenning (Duitsland) — Voorbeeldige Sport- en Ontspanningsfasiliteit.' } },
   { y: '2007', t: { en: 'Roon Argitekte opens in Paternoster, on the West Coast.', af: 'Roon Argitekte open in Paternoster aan die Weskus.' } },
   { y: '2010', t: { en: 'The stadium is upgraded for the FIFA World Cup with the BSP Architects Consortium — Award for Technical Excellence.', af: 'Die stadion word saam met die BSP Architects Consortium vir die FIFA Wêreldbeker opgegradeer — Toekenning vir Tegniese Uitnemendheid.' } },
-  { y: '2019 –', t: { en: 'Huis Hardekool in Stellenbosch, the Paternoster Brewery, House Braak on the beachfront.', af: 'Huis Hardekool in Stellenbosch, die Paternoster-brouery, Huis Braak aan die strandfront.' } },
+  { y: '2019 –', t: { en: 'A house in the forest in Stellenbosch, the Paternoster Brewery and a house on the Paternoster rocks.', af: '’n Huis in die bos in Stellenbosch, die Paternoster-brouery en ’n huis op die Paternoster-rotse.' } },
 ];
 
 const schema = [
@@ -30,7 +30,7 @@ const schema = [
   },
 ];
 ---
-<Base lang={lang} route="about" ogImage="huis-hardekool-site-architect" schema={schema} pageType="AboutPage">
+<Base lang={lang} route="about" ogImage="stellenbosch-forest-house-site-architect" schema={schema} pageType="AboutPage">
   <PageHero
     lang={lang}
     route="about"
@@ -57,8 +57,8 @@ const schema = [
         </p>
         <p>
           {en
-            ? `For larger work the practice is supported by the ${business.consortium} in Pretoria and Rustenburg, of which Alvin is a co-director. Over ${years} years he has designed, planned and administered projects of every kind — family homes and holiday houses, a retirement village, laboratories, a museum, a brewery, and a 40 000-seat stadium.`
-            : `Vir groter werk word die praktyk gesteun deur die ${business.consortium} in Pretoria en Rustenburg, waarvan Alvin ’n mededirekteur is. Oor ${years} jaar het hy projekte van elke soort ontwerp, beplan en geadministreer — gesinshuise en vakansiehuise, ’n aftree-oord, laboratoriums, ’n museum, ’n brouery en ’n stadion met 40 000 sitplekke.`}
+            ? `For larger work the practice is supported by the ${business.consortium} in Pretoria and Rustenburg, of which Alvin is a co-director. Over ${years} years he has designed, planned and administered projects of every kind — family homes and holiday houses, a retirement village, laboratories, a museum, a brewery, and a 45 000-seat stadium.`
+            : `Vir groter werk word die praktyk gesteun deur die ${business.consortium} in Pretoria en Rustenburg, waarvan Alvin ’n mededirekteur is. Oor ${years} jaar het hy projekte van elke soort ontwerp, beplan en geadministreer — gesinshuise en vakansiehuise, ’n aftree-oord, laboratoriums, ’n museum, ’n brouery en ’n stadion met 45 000 sitplekke.`}
         </p>
         <p>
           {en
@@ -112,23 +112,23 @@ const schema = [
   .intro__fig :global(img) { display: block; width: 100%; height: auto; border-radius: 18px; }
   .intro__fig figcaption { margin-top: 0.85rem; color: rgb(11 22 29 / 0.55); }
   .intro__eyebrow { color: var(--color-red); }
-  .intro__h { margin: 0.75rem 0 2rem; font-size: clamp(2.6rem, 5.5vw, 5rem); }
+  .intro__h { margin: 0.75rem 0 2rem; font-size: clamp(2.08rem, 4.4vw, 4rem); }
   .intro__text { max-width: 44rem; color: rgb(11 22 29 / 0.82); font-size: 1.05rem; }
   .intro__lead { font-family: var(--font-serif); font-size: clamp(1.35rem, 2vw, 1.75rem); line-height: 1.35; color: var(--color-ink); }
   .intro__quote p { margin-top: 2.5rem; padding-left: 1.5rem; border-left: 2px solid var(--color-red); font-family: var(--font-serif); font-style: italic; font-size: clamp(1.4rem, 2.2vw, 1.9rem); line-height: 1.3; color: var(--color-ink); }
   .tl { max-width: 105rem; margin: 0 auto; padding: 0 clamp(1.25rem, 5vw, 6rem) clamp(4rem, 9vw, 8rem); }
-  .tl__h { font-size: clamp(2.4rem, 5vw, 4.6rem); }
+  .tl__h { font-size: clamp(1.92rem, 4vw, 3.68rem); }
   .tl__list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr)); gap: 2rem 1.75rem; margin-top: 2.5rem; }
   .tl__list li { padding-top: 1rem; border-top: 2px solid var(--color-ink); }
-  .tl__y { font-size: 2.6rem; line-height: 1; }
+  .tl__y { font-size: 2.08rem; line-height: 1; }
   .tl__list p { margin-top: 0.6rem; color: rgb(11 22 29 / 0.78); font-size: 0.95rem; }
   .awards { background: var(--color-ink-2); }
   .awards__in { max-width: 105rem; margin: 0 auto; padding: clamp(4rem, 9vw, 8rem) clamp(1.25rem, 5vw, 6rem); }
-  .awards__h { font-size: clamp(2.4rem, 5vw, 4.6rem); }
+  .awards__h { font-size: clamp(1.92rem, 4vw, 3.68rem); }
   .awards__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; margin-top: 2.5rem; align-items: start; }
   @media (min-width: 900px) { .awards__grid { grid-template-columns: repeat(3, 1fr); } }
   .awards__grid figure :global(img) { display: block; width: 100%; max-width: 20rem; height: auto; border-radius: 14px; }
   .awards__grid figcaption, .awards__third p { margin-top: 1rem; color: rgb(255 255 255 / 0.78); }
-  .awards__grid .display { display: block; font-size: 3rem; line-height: 1; color: var(--color-sand); margin-bottom: 0.4rem; }
+  .awards__grid .display { display: block; font-size: 2.4rem; line-height: 1; color: var(--color-sand); margin-bottom: 0.4rem; }
   .awards__third .link-arrow { margin-top: 1.25rem; min-height: 44px; }
 </style>

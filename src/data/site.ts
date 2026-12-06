@@ -22,15 +22,16 @@ export const business = {
   founded: 1980,
   paternosterSince: 2007,
   consortium: 'BSP Architects Consortium',
+  /** Professional registrations, as on Alvin's letterhead. */
+  registrations: ['SACAP 2571', 'SAIA / CIFA 3731'],
   phones: {
-    office: { display: '022 752 2098', e164: '+27227522098' },
     mobile: { display: '083 326 3281', e164: '+27833263281' },
   },
   /** WhatsApp goes to the mobile number. */
   whatsapp: '27833263281',
   facebook: 'https://www.facebook.com/RoonArgitekte/',
   address: {
-    en: { street: '10 Kriedoring Road', suburb: 'Bek Bay' },
+    en: { street: '10 Kriedoring Way', suburb: 'Bekbaai' },
     af: { street: 'Kriedoringweg 10', suburb: 'Bekbaai' },
     locality: 'Paternoster',
     region: 'Western Cape',

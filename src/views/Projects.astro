@@ -20,10 +20,10 @@ const cats: { cat: Category; intro: { en: string; af: string } }[] = [
     lang={lang}
     route="projects"
     image="royal-bafokeng-2010-canopy"
-    lines={lang === 'en' ? [{ t: 'Four decades,' }, { t: 'one drawing board', i: true }] : [{ t: 'Vier dekades,' }, { t: 'een tekenbord', i: true }]}
+    lines={lang === 'en' ? [{ t: 'Five decades' }, { t: 'of experience', i: true }] : [{ t: 'Vyf dekades' }, { t: 'ondervinding', i: true }]}
     lede={lang === 'en'
-      ? 'From the first houses of 1981 to the Paternoster Brewery — work designed under Alvin Roon Argitek, Roon en Henkel, Waterston Weyer Roon and today Roon Argitekte.'
-      : 'Van die eerste huise van 1981 tot die Paternoster-brouery — werk ontwerp onder Alvin Roon Argitek, Roon en Henkel, Waterston Weyer Roon en vandag Roon Argitekte.'}
+      ? 'From the first houses in 1975 to today — first as Alvin Roon, then Roon and Henkel, Waterston Weyer Roon and now Roon Architects.'
+      : 'Van die eerste huise in 1975 tot vandag — eers as Alvin Roon, toe Roon en Henkel, Waterston Weyer Roon en nou Roon Argitekte.'}
   />
   <div class="paper">
     {cats.map(({ cat, intro }, ci) => {
@@ -56,7 +56,7 @@ const cats: { cat: Category; intro: { en: string; af: string } }[] = [
   .cat { max-width: 105rem; margin: 0 auto; padding: clamp(3.5rem, 8vw, 7rem) clamp(1.25rem, 5vw, 6rem); border-bottom: 1px solid rgb(11 22 29 / 0.12); }
   .cat__head { display: grid; gap: 0.75rem; max-width: 46rem; }
   .cat__n { color: var(--color-red); }
-  .cat__h { font-size: clamp(2.6rem, 6vw, 5.4rem); }
+  .cat__h { font-size: clamp(2.08rem, 4.8vw, 4.32rem); }
   .cat__h a:hover { font-style: italic; }
   .cat__head p { color: rgb(11 22 29 / 0.75); font-size: 1.1rem; }
   .cat__all { min-height: 44px; }

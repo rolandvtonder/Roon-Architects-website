@@ -2,9 +2,10 @@ import type { T } from '../i18n/routes';
 import type { ImageKey } from './images';
 
 /**
- * The portfolio. Facts (names, places, years, firm credits, awards) come from
- * the practice's previous website; the prose is rewritten from it. Projects
- * appear on their category page in the order listed here (newest first).
+ * The portfolio. Titles and descriptions are Alvin Roon's own (from his
+ * Web1.xlsx notes): private houses are named by a description, not the
+ * client's name. Places, years and firm credits are as on the original site.
+ * Projects appear on their category page in the order listed here.
  */
 
 export type Category = 'residential' | 'sports' | 'commercial';
@@ -40,17 +41,17 @@ export const projects: Project[] = [
     year: '2010',
     credit: 'Roon Architects with BSP Architects Consortium',
     summary: {
-      en: 'Upgrading the Sports Palace to FIFA requirements for the 2010 World Cup — and weaving complex new forms into a stadium that was already there.',
-      af: 'Die opgradering van die Sportpaleis tot FIFA-vereistes vir die 2010 Wêreldbeker — en die inweef van komplekse nuwe vorms in ’n bestaande stadion.',
+      en: 'The stadium upgraded for the 2010 FIFA World Cup: an upper tier with a new roof structure.',
+      af: 'Die stadion opgegradeer vir die 2010 FIFA Wêreldbeker: ’n boonste pawiljoen met ’n nuwe dakstruktuur.',
     },
     body: [
       {
-        en: 'For the 2010 FIFA World Cup the stadium had to meet FIFA’s requirements. The upgrade was designed by Roon Architects from Paternoster together with the BSP Architects Consortium, adding a new cable-stayed canopy and walkways without losing the character of the original pavilions.',
-        af: 'Vir die 2010 FIFA Wêreldbeker moes die stadion aan FIFA se vereistes voldoen. Die opgradering is deur Roon Argitekte van Paternoster saam met die BSP Architects Consortium ontwerp, met ’n nuwe kabelgesteunde kap en loopbrûe sonder om die karakter van die oorspronklike paviljoene te verloor.',
+        en: 'For the 2010 FIFA World Cup requirements the upgrade was designed by Roon Architects (by now in Paternoster) together with the BSP Architects Consortium — adding an upper tier with a new roof structure.',
+        af: 'Vir die 2010 FIFA Wêreldbeker-vereistes is die opgradering deur Roon Argitekte (teen dié tyd in Paternoster) saam met die BSP Architects Consortium ontwerp — met ’n nuwe boonste pawiljoen en ’n nuwe dakstruktuur.',
       },
       {
-        en: 'The work received an Award for Technical Excellence in 2010 for the way it integrates the complex existing and new forms.',
-        af: 'Die werk het in 2010 ’n Toekenning vir Tegniese Uitnemendheid ontvang vir die manier waarop dit die komplekse bestaande en nuwe vorms integreer.',
+        en: 'The work received an Award for Technical Excellence in 2010 for integrating the complex existing and new forms.',
+        af: 'Die werk het in 2010 ’n Toekenning vir Tegniese Uitnemendheid ontvang vir die integrasie van die komplekse bestaande en nuwe vorms.',
       },
     ],
     awards: [{ en: 'Award for Technical Excellence, 2010', af: 'Toekenning vir Tegniese Uitnemendheid, 2010' }],
@@ -65,17 +66,17 @@ export const projects: Project[] = [
     credit: WWR,
     featured: true,
     summary: {
-      en: 'It began as a pavilion beside an informal soccer field and grew into a 40 000-seat stadium — the project that earned the practice national and international awards.',
-      af: 'Dit het begin as ’n paviljoen langs ’n informele sokkerveld en gegroei tot ’n stadion met 40 000 sitplekke — die projek wat die praktyk nasionale en internasionale toekennings besorg het.',
+      en: 'The first phase of the stadium, before the 2010 World Cup upgrade.',
+      af: 'Hierdie eerste fase van die stadion, voor die 2010 Wêreldbeker-opgradering.',
     },
     body: [
       {
-        en: 'The brief started small: a pavilion around an informal soccer field. It grew into a full stadium, planned as a 15 000-seat soccer and athletics venue with a swimming-pool complex, tennis and netball courts.',
-        af: 'Die opdrag het klein begin: ’n paviljoen rondom ’n informele sokkerveld. Dit het gegroei tot ’n volwaardige stadion, beplan as ’n sokker- en atletiekbaan met 15 000 sitplekke, ’n swembadkompleks, tennis- en netbalbane.',
+        en: 'It started as seating on a berm around an informal soccer field. The stadium was planned for 15 000 seats for soccer and athletics, with a swimming-pool complex, tennis and netball courts.',
+        af: 'Dit het begin as sitplekke op ’n wal rondom ’n informele sokkerveld. Die stadion is beplan vir 15 000 sitplekke vir sokker en atletiek, met ’n swembadkompleks, tennis- en netbalbane.',
       },
       {
-        en: 'At tender stage the Bafokeng Council raised the seating to 40 000. The larger east pavilion now outweighed the main west pavilion, and the design had to rebalance the whole bowl. The original design was by Waterston Weyer Roon Architects.',
-        af: 'Tydens die tenderfase het die Bafokeng-raad die sitplekke na 40 000 verhoog. Die groter oostelike paviljoen het die hoof- westelike paviljoen oorheers, en die ontwerp moes die hele bak herbalanseer. Die oorspronklike ontwerp is deur Waterston Weyer Roon Argitekte.',
+        en: 'At tender stage the Bafokeng Council raised the seating to 40 000, which unbalanced the main west pavilion against the larger east pavilion. The original design was by Waterston Weyer Roon Architects.',
+        af: 'Tydens die tenderfase het die Bafokeng-raad die sitplekke na 40 000 verhoog, wat die hoof- westelike paviljoen teenoor die groter oostelike paviljoen uit balans gebring het. Die oorspronklike ontwerp is deur Waterston Weyer Roon Argitekte.',
       },
     ],
     awards: [
@@ -87,76 +88,62 @@ export const projects: Project[] = [
 
   /* ----------------------------------------------------------- residential */
   {
-    id: 'huis-braak',
+    id: 'paternoster-rocks-house',
     category: 'residential',
-    name: { en: 'House Braak', af: 'Huis Braak' },
+    name: { en: 'House on the Paternoster Rocks', af: 'Huis op die Paternoster-rotse' },
     place: { en: 'Paternoster', af: 'Paternoster' },
     year: '2021',
     credit: AR,
     featured: true,
     summary: {
-      en: 'A whitewashed house on the Paternoster beachfront where every window is placed with a purpose — for a view, for light, or for a moment of stone.',
-      af: '’n Witgekalkte huis aan die Paternoster-strandfront waar elke venster met ’n doel geplaas is — vir ’n uitsig, vir lig, of vir ’n oomblik klip.',
+      en: 'Traditional thick white walls and a lath stoep roof, with a view out of the wind beyond compare.',
+      af: 'Tradisionele dik wit mure en ’n latjie-stoepdak, met ’n uitsig uit die wind sonder weerga.',
     },
     body: [
       {
-        en: 'House Braak takes the language of the West Coast — thick white walls, a reed-covered stoep, sculpted chimneys — and opens it carefully to the Atlantic. Windows are treated each with a purpose: some frame the sea, some catch the morning light, one frames a hand-laid stone column.',
-        af: 'Huis Braak neem die taal van die Weskus — dik wit mure, ’n rietgedekte stoep, gebeeldhoude skoorstene — en maak dit versigtig oop na die Atlantiese Oseaan. Elke venster is met ’n doel ontwerp: sommige omraam die see, sommige vang die oggendlig, een omraam ’n handgelegde klippilaar.',
-      },
-      {
-        en: 'In the living room a combined skylight and chimney rises over an arched hearth, so the fire and the sky share the same opening.',
-        af: 'In die woonkamer styg ’n gekombineerde dakvenster en skoorsteen oor ’n geboë kaggel, sodat die vuur en die lug dieselfde opening deel.',
+        en: 'A combined double chimney and skylight is the house’s defining feature.',
+        af: '’n Gekombineerde dubbele skoorsteen en dakvenster is die huis se kenmerk.',
       },
     ],
-    images: ['huis-braak-veranda-sea-view', 'huis-braak-exterior', 'huis-braak-street', 'huis-braak-living-room', 'huis-braak-window-stone-column', 'huis-braak-window-light', 'huis-braak-bathroom', 'huis-braak-shower'],
+    images: ['paternoster-rocks-house-veranda-sea-view', 'paternoster-rocks-house-exterior', 'paternoster-rocks-house-street', 'paternoster-rocks-house-living-room', 'paternoster-rocks-house-window-stone-column', 'paternoster-rocks-house-window-light', 'paternoster-rocks-house-bathroom', 'paternoster-rocks-house-shower'],
   },
   {
-    id: 'huis-hardekool',
+    id: 'stellenbosch-forest-house',
     category: 'residential',
-    name: { en: 'Huis Hardekool', af: 'Huis Hardekool' },
+    name: { en: 'Stellenbosch House in the Forest', af: 'Stellenbosch-huis in die bos' },
     place: { en: 'Stellenbosch', af: 'Stellenbosch' },
     year: '2019',
     credit: AR,
     featured: true,
     summary: {
-      en: 'An A-frame house remade into a six-bedroom family home, with a new three-level wing of steel, glass and stone on a 30-degree slope.',
-      af: '’n A-raamhuis omskep in ’n gesinshuis met ses slaapkamers, met ’n nuwe drievlak-vleuel van staal, glas en klip teen ’n helling van 30 grade.',
+      en: 'The old three-level A-frame house was altered and a new wing built over the 30-degree slope — now an eight-bedroom house.',
+      af: 'Die ou drievlak-A-raamhuis is verander en ’n nuwe vleuel oor die helling van 30 grade gebou — nou ’n huis met agt slaapkamers.',
     },
-    body: [
-      {
-        en: 'The original house was a three-level A-frame. It was converted into a two-storey building with six bedrooms and a garage, and joined to a new three-level wing that steps down a 30-degree wooded slope.',
-        af: 'Die oorspronklike huis was ’n drievlak-A-raam. Dit is omskep in ’n dubbelverdieping-gebou met ses slaapkamers en ’n motorhuis, en verbind met ’n nuwe drievlak-vleuel wat teen ’n beboste helling van 30 grade afsak.',
-      },
-      {
-        en: 'A suspended fireplace hangs in the double-volume living room; weathered steel, hand-laid stone and timber ceilings keep the house quiet among the eucalyptus.',
-        af: '’n Hangende kaggel hang in die dubbelvolume-woonkamer; verweerde staal, handgelegde klip en houtplafonne hou die huis stil tussen die bloekombome.',
-      },
-    ],
-    images: ['huis-hardekool-living-room', 'huis-hardekool-exterior', 'huis-hardekool-glass-wing', 'huis-hardekool-pool-deck', 'huis-hardekool-lived-in', 'huis-hardekool-fireplace', 'huis-hardekool-stair', 'huis-hardekool-gable-screen', 'huis-hardekool-gallery', 'huis-hardekool-kitchen', 'huis-hardekool-bathroom'],
+    images: ['stellenbosch-forest-house-living-room', 'stellenbosch-forest-house-exterior', 'stellenbosch-forest-house-glass-wing', 'stellenbosch-forest-house-pool-deck', 'stellenbosch-forest-house-lived-in', 'stellenbosch-forest-house-fireplace', 'stellenbosch-forest-house-stair', 'stellenbosch-forest-house-gable-screen', 'stellenbosch-forest-house-gallery', 'stellenbosch-forest-house-kitchen', 'stellenbosch-forest-house-bathroom'],
   },
   {
-    id: 'huis-hanekom',
+    id: 'paternoster-fisherman-house',
     category: 'residential',
-    name: { en: 'Huis Hanekom', af: 'Huis Hanekom' },
+    name: { en: 'Paternoster Fisherman’s House', af: 'Paternoster-vissermanshuis' },
     place: { en: 'Paternoster', af: 'Paternoster' },
     year: '2012',
     credit: AR,
     summary: {
-      en: 'A Paternoster house drawn in the village’s own vocabulary of white walls and simple gables.',
-      af: '’n Paternoster-huis geteken in die dorp se eie woordeskat van wit mure en eenvoudige gewels.',
+      en: 'The old stone building extended, designed with Paternoster characteristics: thick walls and corrugated iron.',
+      af: 'Die ou klipgebou aangebou, ontwerp met Paternoster-eienskappe: dik mure en sinkplaat.',
     },
-    images: ['huis-hanekom-sketch'],
+    images: ['paternoster-fisherman-house-sketch'],
   },
   {
-    id: 'houses-jacka-fernandes',
+    id: 'typical-paternoster',
     category: 'residential',
-    name: { en: 'House Jacka & House Fernandes', af: 'Huis Jacka & Huis Fernandes' },
+    name: { en: 'Typical Paternoster', af: 'Tipies Paternoster' },
     place: { en: 'Paternoster', af: 'Paternoster' },
     year: '2008 · 2011',
     credit: AR,
     summary: {
-      en: 'Two Paternoster homes, 2008 and 2011: whitewashed gables, deep pergolas and garages kept low to the street.',
-      af: 'Twee Paternoster-huise, 2008 en 2011: witgekalkte gewels, diep pergolas en motorhuise wat laag teen die straat gehou word.',
+      en: 'Every house designed by our office fulfils the client’s specific requirements, but in such a manner that the Paternoster character is maintained.',
+      af: 'Elke huis wat ons kantoor ontwerp, voldoen aan die kliënt se spesifieke vereistes, maar só dat die Paternoster-karakter behoue bly.',
     },
     images: ['paternoster-house-gable', 'paternoster-house-street'],
   },
@@ -174,17 +161,17 @@ export const projects: Project[] = [
     images: ['jacobsbaai-retirement-village'],
   },
   {
-    id: 'huis-lubbe',
+    id: 'old-fishery-managers-house',
     category: 'residential',
-    name: { en: 'Huis Lubbe', af: 'Huis Lubbe' },
+    name: { en: 'Old Fishery Manager’s House', af: 'Ou vissery-bestuurder se huis' },
     place: { en: 'Paternoster', af: 'Paternoster' },
     year: '2006',
     credit: AR,
     summary: {
-      en: 'Thatch and white walls in Paternoster — the first of the practice’s West Coast houses.',
-      af: 'Grasdak en wit mure in Paternoster — die eerste van die praktyk se Weskus-huise.',
+      en: 'An old stone house beside the Paternoster waterfront, converted to meet new requirements.',
+      af: '’n Ou kliphuis langs die Paternoster-waterkant, omgebou om aan nuwe vereistes te voldoen.',
     },
-    images: ['huis-lubbe-thatch', 'huis-lubbe-entrance', 'huis-lubbe-sketch'],
+    images: ['old-fishery-managers-house-thatch', 'old-fishery-managers-house-entrance', 'old-fishery-managers-house-sketch'],
   },
   {
     id: 'oubaai-village',
@@ -206,82 +193,82 @@ export const projects: Project[] = [
     images: ['oubaai-village-houses', 'oubaai-village-terraces'],
   },
   {
-    id: 'house-woolley',
+    id: 'house-on-woodhill-fairways',
     category: 'residential',
-    name: { en: 'House Woolley', af: 'Huis Woolley' },
+    name: { en: 'House on Woodhill Fairways', af: 'Huis op Woodhill Fairways' },
     place: { en: 'Pretoria', af: 'Pretoria' },
     year: '2002',
     credit: WWR,
     summary: {
-      en: 'Low brick volumes and sheltering roofs stepping down a Pretoria site.',
-      af: 'Lae baksteenvolumes en beskuttende dakke wat teen ’n Pretoria-erf afsak.',
+      en: 'Using views over the fairways to the west, while letting in sun through clerestory windows under triangular floating roofs.',
+      af: 'Uitsigte oor die fairways na die weste, met son wat deur hoë vensterbande onder driehoekige swewende dakke inkom.',
     },
-    images: ['house-woolley-steps', 'house-woolley-roofs', 'house-woolley-sketch'],
+    images: ['woodhill-fairways-house-steps', 'woodhill-fairways-house-roofs', 'woodhill-fairways-house-sketch'],
   },
   {
-    id: 'natures-valley-proposal',
+    id: 'house-on-the-garden-route',
     category: 'residential',
-    name: { en: 'Proposed House Van Schalkwyk', af: 'Voorgestelde Huis Van Schalkwyk' },
+    name: { en: 'House on the Garden Route', af: 'Huis in die Tuinroete' },
     place: { en: 'Nature’s Valley', af: 'Nature’s Valley' },
     year: '1998',
     credit: AR,
     summary: {
-      en: 'A proposal for a timber and stone house among the trees of Nature’s Valley.',
-      af: '’n Voorstel vir ’n hout-en-klip-huis tussen die bome van Nature’s Valley.',
+      en: 'Timber and concrete in the Nature’s Valley forest — planned, but not built.',
+      af: 'Hout en beton in die Nature’s Valley-bos — beplan, maar nie gebou nie.',
     },
     images: ['natures-valley-proposal'],
   },
   {
-    id: 'klein-bosveld',
+    id: 'bushveld-on-the-highveld',
     category: 'residential',
-    name: { en: 'Klein Bosveld development', af: 'Klein Bosveld-ontwikkeling' },
+    name: { en: 'Bushveld on the Highveld', af: 'Bosveld op die Hoëveld' },
     place: { en: 'Witbank', af: 'Witbank' },
     year: '1994',
     credit: WWR,
     summary: {
-      en: 'A residential development of thatched, bushveld-scaled houses.',
-      af: '’n Residensiële ontwikkeling van grasdakhuise op bosveldskaal.',
+      en: 'A complex of four individual houses in Witbank.',
+      af: '’n Kompleks van vier individuele huise in Witbank.',
     },
     images: ['klein-bosveld-witbank'],
   },
   {
-    id: 'huis-van-schalkwyk',
+    id: 'randjiesfontein-house',
     category: 'residential',
-    name: { en: 'Huis Van Schalkwyk', af: 'Huis Van Schalkwyk' },
+    name: { en: 'Randjiesfontein House', af: 'Randjiesfontein-huis' },
     place: { en: 'Randjesfontein', af: 'Randjesfontein' },
     year: '1988',
     credit: RH,
     summary: {
-      en: 'Face brick, clerestory glass and a garden that runs right up to the house.',
-      af: 'Siersteen, hoë vensterbande en ’n tuin wat tot teen die huis loop.',
+      en: 'Blending the green surroundings with comfortable living.',
+      af: 'Die groen omgewing en gemaklike leef, saamgevoeg.',
     },
-    images: ['huis-van-schalkwyk-randjesfontein', 'huis-van-schalkwyk-lawn'],
+    images: ['randjiesfontein-house-garden', 'randjiesfontein-house-lawn'],
   },
   {
-    id: 'house-polley',
+    id: 'house-in-north-west',
     category: 'residential',
-    name: { en: 'House Polley', af: 'Huis Polley' },
+    name: { en: 'House in North West', af: 'Huis in Noordwes' },
     place: { en: 'Mafikeng', af: 'Mafikeng' },
     year: '1987',
     credit: RH,
     summary: {
-      en: 'A pyramid roof over a brick house, photographed under construction.',
-      af: '’n Piramidedak oor ’n baksteenhuis, tydens konstruksie afgeneem.',
+      en: 'Concrete, brick, timber and thatch on the edge of old Boer War trenches.',
+      af: 'Beton, baksteen, hout en grasdak op die rand van ou Boereoorlog-loopgrawe.',
     },
-    images: ['house-polley-mafikeng', 'house-polley-mafikeng-roof'],
+    images: ['north-west-house', 'north-west-house-roof'],
   },
   {
-    id: 'huis-welthagen-kemp',
+    id: 'pretoria-houses',
     category: 'residential',
-    name: { en: 'Huis Welthagen & Huis Kemp', af: 'Huis Welthagen & Huis Kemp' },
+    name: { en: 'Pretoria Houses', af: 'Pretoria-huise' },
     place: { en: 'Pretoria', af: 'Pretoria' },
     year: '1981',
     credit: 'Alvin Roon Argitek',
     summary: {
-      en: 'Two of the first houses from Alvin Roon’s own practice — brick, stairs and shaded courtyards.',
-      af: 'Twee van die eerste huise uit Alvin Roon se eie praktyk — baksteen, trappe en skaduryke binnehowe.',
+      en: 'Two of the first houses from Alvin Roon’s office.',
+      af: 'Twee van die eerste huise uit Alvin Roon se kantoor.',
     },
-    images: ['huis-welthagen-pretoria', 'huis-kemp-pretoria'],
+    images: ['pretoria-house-stairs', 'pretoria-house-courtyard'],
   },
 
   /* ------------------------------------------------------------ commercial */
@@ -294,17 +281,14 @@ export const projects: Project[] = [
     credit: AR,
     featured: true,
     summary: {
-      en: 'A brewery and tasting room that reads like a West Coast barn: a dark corrugated gable riding on thick whitewashed walls.',
-      af: '’n Brouery en proelokaal wat soos ’n Weskus-skuur lees: ’n donker sinkgewel op dik witgekalkte mure.',
+      en: 'A brewery and tasting room in a West Coast barn, with thick whitewashed walls and corrugated sheeting finishes.',
+      af: '’n Brouery en proelokaal in ’n Weskus-skuur, met dik witgekalkte mure en sinkplaat-afwerkings.',
     },
-    body: [
-      {
-        en: 'The brewery sits low in the strandveld. Inside, a steel portal frame and timber roof cover the brewhouse and a tasting area around a curved bar; folding doors open the room to the outside.',
-        af: 'Die brouery sit laag in die strandveld. Binne bedek ’n staalportaalraam en houtdak die brouhuis en ’n proelokaal rondom ’n geboë kroeg; voudeure maak die vertrek oop na buite.',
-      },
-    ],
-    status: { en: 'A mezzanine is still to be built.', af: '’n Tussenvloer moet nog gebou word.' },
-    images: ['paternoster-brewery-exterior', 'paternoster-brewery-tasting-room', 'paternoster-brewery-bar', 'paternoster-brewery-interior', 'paternoster-brewery-front', 'paternoster-brewery-lounge', 'paternoster-brewery-tasting'],
+    status: {
+      en: 'A mezzanine inside and four tourist cottages are still to be built.',
+      af: '’n Tussenvloer binne en vier toeriste-kothuise moet nog gebou word.',
+    },
+    images: ['paternoster-brewery-exterior', 'paternoster-brewery-silo', 'paternoster-brewery-tasting-room', 'paternoster-brewery-bar', 'paternoster-brewery-interior', 'paternoster-brewery-front', 'paternoster-brewery-lounge', 'paternoster-brewery-tasting'],
   },
   {
     id: 'jacobsbaai-business-centre',
@@ -314,21 +298,21 @@ export const projects: Project[] = [
     year: '2012',
     credit: AR,
     summary: {
-      en: 'A small business centre for a West Coast village, begun in 2012.',
-      af: '’n Klein besigheidsentrum vir ’n Weskus-dorp, begin in 2012.',
+      en: 'A business centre for the West Coast village of Jacobsbaai, begun in 2012.',
+      af: '’n Besigheidsentrum vir die Weskus-dorp Jacobsbaai, begin in 2012.',
     },
-    images: ['jacobsbaai-business-centre', 'jacobsbaai-business-centre-sketch', 'jacobsbaai-business-centre-gable'],
+    images: ['jacobsbaai-business-centre-sketch', 'jacobsbaai-business-centre-gable'],
   },
   {
-    id: 'ist-green',
+    id: 'ist-office-development',
     category: 'commercial',
-    name: { en: 'IST Green office development (proposal)', af: 'IST Green-kantoorontwikkeling (voorstel)' },
+    name: { en: 'IST Office Development', af: 'IST-kantoorontwikkeling' },
     place: { en: 'N1 highway, Pretoria', af: 'N1-snelweg, Pretoria' },
     year: '2003',
     credit: WWR,
     summary: {
-      en: 'A proposal for a green office campus beside the N1.',
-      af: '’n Voorstel vir ’n groen kantoorkampus langs die N1.',
+      en: 'One of the most technically innovative development firms of the 1980s and 1990s had to be shelved — and this extension proposal next to the N1 with it.',
+      af: 'Een van die tegnies mees innoverende ontwikkelingsfirmas van die 1980’s en 1990’s moes gestaak word — en hierdie uitbreidingsvoorstel langs die N1 daarmee saam.',
     },
     images: ['ist-green-office-proposal'],
   },
@@ -340,8 +324,8 @@ export const projects: Project[] = [
     year: '2000',
     credit: `${WWR} with KWP Architects`,
     summary: {
-      en: 'The former Mint building converted into the National Cultural History Museum, with an arched glass canopy over Ndebele-patterned walls.',
-      af: 'Die voormalige Munt-gebou omskep in die Nasionale Kultuurhistoriese Museum, met ’n geboë glaskap oor mure met Ndebele-patrone.',
+      en: 'The former Mint building converted into the National Cultural History Museum, with a barrel-vaulted entrance between the office block and the combined storerooms and exhibition areas.',
+      af: 'Die voormalige Munt-gebou omskep in die Nasionale Kultuurhistoriese Museum, met ’n tonnelgewelf-ingang tussen die kantoorblok en die gekombineerde stoorkamers en uitstallingsareas.',
     },
     images: ['national-cultural-history-museum-canopy', 'national-cultural-history-museum-mural'],
   },
@@ -353,8 +337,8 @@ export const projects: Project[] = [
     year: '1984',
     credit: RH,
     summary: {
-      en: 'Research laboratories in brick with exposed red steel, outside Pretoria.',
-      af: 'Navorsingslaboratoriums in baksteen met sigbare rooi staal, buite Pretoria.',
+      en: 'Comprehensive experimental development with a political aftermath.',
+      af: 'Omvattende eksperimentele ontwikkeling met ’n politieke nadraai.',
     },
     images: ['roodeplaat-research-laboratories', 'roodeplaat-research-laboratories-brick'],
   },
@@ -362,5 +346,3 @@ export const projects: Project[] = [
 
 export const byCategory = (c: Category) => projects.filter((p) => p.category === c);
 export const featured = () => projects.filter((p) => p.featured);
-
-export const CATEGORY_ROUTE = { residential: 'residential', sports: 'sports', commercial: 'commercial' } as const;

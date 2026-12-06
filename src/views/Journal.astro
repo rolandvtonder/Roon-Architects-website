@@ -22,11 +22,11 @@ const schema = journal.map((j) => ({
   image: j.images.slice(0, 8).map((k) => ({ '@type': 'ImageObject', contentUrl: new URL(photo(k).src.src, SITE_URL).href, caption: photo(k).alt[lang] })),
 }));
 ---
-<Base lang={lang} route="journal" ogImage="huis-hardekool-site-steel" schema={schema} pageType="CollectionPage">
+<Base lang={lang} route="journal" ogImage="stellenbosch-forest-house-site-steel" schema={schema} pageType="CollectionPage">
   <PageHero
     lang={lang}
     route="journal"
-    image="huis-hardekool-site-panorama"
+    image="stellenbosch-forest-house-site-panorama"
     lines={en ? [{ t: 'On site,' }, { t: 'in the dust', i: true }] : [{ t: 'Op die terrein,' }, { t: 'in die stof', i: true }]}
     lede={en
       ? 'Architecture is finished on site. These are the build photos from the practice’s Facebook page — foundations, steel, stone and the day the client moves in.'
@@ -71,9 +71,9 @@ const schema = journal.map((j) => ({
   .jr { max-width: 105rem; margin: 0 auto; padding: clamp(3.5rem, 8vw, 7rem) clamp(1.25rem, 5vw, 6rem) 0; scroll-margin-top: 5rem; }
   .jr__head { max-width: 46rem; margin-bottom: 2.5rem; }
   .jr__meta { color: rgb(255 255 255 / 0.6); }
-  .jr__h { margin-top: 0.75rem; font-size: clamp(2.2rem, 4.6vw, 4.2rem); }
+  .jr__h { margin-top: 0.75rem; font-size: clamp(1.76rem, 3.68vw, 3.36rem); }
   .jr__head p { margin-top: 1.1rem; color: rgb(255 255 255 / 0.78); }
   .jr__link { margin-top: 1.25rem; min-height: 44px; }
   .jfb { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; max-width: 105rem; margin: 0 auto; padding: clamp(4rem, 8vw, 7rem) clamp(1.25rem, 5vw, 6rem); }
-  .jfb__h { font-size: clamp(2.2rem, 5vw, 4.4rem); }
+  .jfb__h { font-size: clamp(1.76rem, 4vw, 3.52rem); }
 </style>

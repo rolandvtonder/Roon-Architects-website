@@ -53,8 +53,8 @@ export const META: Record<RouteKey, { title: T; description: T }> = {
       af: 'Projekte | Huise, Stadions & Kommersieel | Roon Argitekte',
     },
     description: {
-      en: 'Four decades of projects by Roon Architects: West Coast homes, the award-winning Royal Bafokeng Sports Palace, the Paternoster Brewery and more.',
-      af: 'Vier dekades se projekte deur Roon Argitekte: Weskus-huise, die bekroonde Royal Bafokeng-sportpaleis, die Paternoster-brouery en meer.',
+      en: 'Five decades of projects by Roon Architects: West Coast homes, the award-winning Royal Bafokeng Sports Palace, the Paternoster Brewery and more.',
+      af: 'Vyf dekades se projekte deur Roon Argitekte: Weskus-huise, die bekroonde Royal Bafokeng-sportpaleis, die Paternoster-brouery en meer.',
     },
   },
   residential: {
@@ -63,8 +63,8 @@ export const META: Record<RouteKey, { title: T; description: T }> = {
       af: 'Residensiële Argitektuur | Huise deur Roon Argitekte',
     },
     description: {
-      en: 'Houses designed by Alvin Roon in Paternoster, Stellenbosch, Pretoria and beyond — from House Braak on the beach to Huis Hardekool on a wooded slope.',
-      af: 'Huise ontwerp deur Alvin Roon in Paternoster, Stellenbosch, Pretoria en verder — van Huis Braak op die strand tot Huis Hardekool teen ’n beboste helling.',
+      en: 'Houses from Limpopo to the Cape by architect Alvin Roon — in Paternoster, Stellenbosch, the Garden Route, Pretoria and North West.',
+      af: 'Huise van Limpopo tot in die Kaap deur argitek Alvin Roon — in Paternoster, Stellenbosch, die Tuinroete, Pretoria en Noordwes.',
     },
   },
   sports: {
@@ -73,7 +73,7 @@ export const META: Record<RouteKey, { title: T; description: T }> = {
       af: 'Royal Bafokeng-sportpaleis | Sportargitektuur',
     },
     description: {
-      en: 'The Royal Bafokeng Sports Palace in Phokeng: ISAA Award for Excellence 2000, IAKS Award 2003, and the 2010 FIFA World Cup upgrade with BSP Architects Consortium.',
+      en: 'The Royal Bafokeng Sports Palace in Phokeng: from seating on a berm to a 45 000-seat stadium, ISAA and IAKS awards, and a 2010 FIFA World Cup venue.',
       af: 'Die Royal Bafokeng-sportpaleis in Phokeng: ISAA-toekenning vir uitnemendheid 2000, IAKS-toekenning 2003 en die 2010 FIFA Wêreldbeker-opgradering.',
     },
   },
@@ -103,8 +103,8 @@ export const META: Record<RouteKey, { title: T; description: T }> = {
       af: 'Konstruksiejoernaal | Op die Terrein met Roon Argitekte',
     },
     description: {
-      en: 'Follow the build: site photos of Huis Hardekool, the Paternoster Brewery and House Braak, from foundations and steelwork to the finished rooms.',
-      af: 'Volg die bouwerk: terreinfoto’s van Huis Hardekool, die Paternoster-brouery en Huis Braak, van fondasies en staalwerk tot die voltooide vertrekke.',
+      en: 'Follow the build: site photos of a house on the Paternoster rocks, a Stellenbosch house in the forest and the Paternoster Brewery, from foundations to finish.',
+      af: 'Volg die bouwerk: terreinfoto’s van ’n huis op die Paternoster-rotse, ’n Stellenbosch-huis in die bos en die Paternoster-brouery, van fondasie tot afwerking.',
     },
   },
   contact: {
@@ -113,8 +113,8 @@ export const META: Record<RouteKey, { title: T; description: T }> = {
       af: 'Kontak Roon Argitekte | Argitek in Paternoster',
     },
     description: {
-      en: 'Talk to architect Alvin Roon about your project. WhatsApp or call 083 326 3281, office 022 752 2098. 10 Kriedoring Road, Bek Bay, Paternoster.',
-      af: 'Praat met argitek Alvin Roon oor u projek. WhatsApp of skakel 083 326 3281, kantoor 022 752 2098. Kriedoringweg 10, Bekbaai, Paternoster.',
+      en: 'Talk to architect Alvin Roon about your project. WhatsApp or call 083 326 3281. 10 Kriedoring Way, Bekbaai, Paternoster. SACAP 2571.',
+      af: 'Praat met argitek Alvin Roon oor u projek. WhatsApp of skakel 083 326 3281. Kriedoringweg 10, Bekbaai, Paternoster. SACAP 2571.',
     },
   },
 };

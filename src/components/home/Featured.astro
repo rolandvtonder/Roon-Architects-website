@@ -7,7 +7,7 @@ import { href, type Lang } from '../../i18n/routes';
 import { UI } from '../../i18n/ui';
 interface Props { lang: Lang; }
 const { lang } = Astro.props;
-const order = ['royal-bafokeng-sports-palace', 'huis-braak', 'huis-hardekool', 'paternoster-brewery'];
+const order = ['royal-bafokeng-sports-palace', 'paternoster-rocks-house', 'stellenbosch-forest-house', 'paternoster-brewery'];
 const list = order.map((id) => projects.find((p) => p.id === id)!);
 const route = { residential: 'residential', sports: 'sports', commercial: 'commercial' } as const;
 ---
@@ -39,7 +39,7 @@ const route = { residential: 'residential', sports: 'sports', commercial: 'comme
   .feat { background: var(--color-ink); padding: clamp(5rem, 10vw, 9rem) 0 clamp(4rem, 8vw, 7rem); }
   .feat__head, .feat__list { max-width: 105rem; margin: 0 auto; padding-inline: clamp(1.25rem, 5vw, 6rem); }
   .feat__eyebrow { color: var(--color-red-ink); }
-  .feat__h { margin-top: 0.75rem; font-size: clamp(2.6rem, 6vw, 5.6rem); }
+  .feat__h { margin-top: 0.75rem; font-size: clamp(2.08rem, 4.8vw, 4.48rem); }
   .feat__list { display: grid; gap: clamp(4rem, 9vw, 8rem); margin-top: clamp(3rem, 6vw, 5rem); }
   .feat__item { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem 4rem; align-items: center; }
   @media (min-width: 1024px) {
@@ -51,7 +51,7 @@ const route = { residential: 'residential', sports: 'sports', commercial: 'comme
   .feat__media :global(img) { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform 1.2s var(--ease-silk); }
   .feat__item:hover .feat__media :global(img) { transform: scale(1.03); }
   .feat__num { color: rgb(255 255 255 / 0.6); }
-  .feat__name { margin-top: 0.9rem; font-size: clamp(2.2rem, 4vw, 3.8rem); }
+  .feat__name { margin-top: 0.9rem; font-size: clamp(1.76rem, 3.2vw, 3.04rem); }
   .feat__name a:hover { font-style: italic; }
   .feat__text p { margin-top: 1.1rem; max-width: 30rem; color: rgb(255 255 255 / 0.78); }
   .feat__award { color: var(--color-sand) !important; }

@@ -80,7 +80,8 @@ const alt = other(lang);
   .nav__brand { color: #fff; position: relative; z-index: 2; }
   /* The paper slab only reaches the wordmark when it is full width. */
   @media (max-width: 576px) {
-    :global(html.menu-open) .nav__brand { color: var(--color-ink); }
+    :global(html.menu-open) .nav__brand :global(.wm-light) { display: none; }
+    :global(html.menu-open) .nav__brand :global(.wm-dark) { display: block; }
   }
   .nav__links { flex: 1; display: flex; justify-content: center; transition: opacity 0.3s; }
   .nav__links ul { display: flex; gap: clamp(1.25rem, 3vw, 3.25rem); }

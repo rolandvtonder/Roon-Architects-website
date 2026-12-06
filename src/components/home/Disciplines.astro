@@ -15,7 +15,7 @@ interface Props { lang: Lang; }
 const { lang } = Astro.props;
 
 const panels: { cat: Category; route: RouteKey; name: [T, T]; own: ImageKey; tint: string; places: T }[] = [
-  { cat: 'residential', route: 'residential', name: [{ en: 'Houses', af: 'Huise' }, { en: '& villages', af: '& dorpe' }], own: 'huis-braak-exterior', tint: '#1b4656', places: { en: 'Paternoster · Stellenbosch · Pretoria', af: 'Paternoster · Stellenbosch · Pretoria' } },
+  { cat: 'residential', route: 'residential', name: [{ en: 'Houses', af: 'Huise' }, { en: '& villages', af: '& dorpe' }], own: 'paternoster-rocks-house-exterior', tint: '#1b4656', places: { en: 'Paternoster · Stellenbosch · Pretoria', af: 'Paternoster · Stellenbosch · Pretoria' } },
   { cat: 'sports', route: 'sports', name: [{ en: 'Sports', af: 'Sport' }, { en: '& leisure', af: '& ontspanning' }], own: 'royal-bafokeng-bowl', tint: '#3a86a3', places: { en: 'Phokeng, North West', af: 'Phokeng, Noordwes' } },
   { cat: 'commercial', route: 'commercial', name: [{ en: 'Commerce', af: 'Handel' }, { en: '& institutions', af: '& instellings' }], own: 'paternoster-brewery-exterior', tint: '#c23a28', places: { en: 'Paternoster · Jacobsbaai · Pretoria', af: 'Paternoster · Jacobsbaai · Pretoria' } },
 ];
@@ -57,7 +57,7 @@ const stats = panels.map((p) => {
   .disc { position: relative; background: var(--color-ink); }
   .disc__head { max-width: 105rem; margin: 0 auto; padding: clamp(4rem, 10vw, 8rem) clamp(1.25rem, 5vw, 6rem) clamp(2rem, 4vw, 3rem); display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem 3rem; }
   .disc__eyebrow { color: var(--color-red-ink); }
-  .disc__h { font-size: clamp(2.6rem, 6vw, 5.6rem); }
+  .disc__h { font-size: clamp(2.08rem, 4.8vw, 4.48rem); }
   .disc__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; height: 100svh; min-height: 640px; overflow: hidden; }
   .disc__panel {
     position: relative; overflow: hidden; display: block; color: #fff;
@@ -72,7 +72,7 @@ const stats = panels.map((p) => {
   .disc__panel:hover .disc__own, .disc__panel:focus-visible .disc__own { opacity: 1; transform: none; }
   .disc__shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgb(6 12 16 / 0.7) 0%, rgb(6 12 16 / 0.15) 40%, rgb(6 12 16 / 0.2) 60%, rgb(6 12 16 / 0.85) 100%); }
   .disc__copy { position: relative; display: flex; flex-direction: column; height: 100%; padding: clamp(1.5rem, 2.5vw, 2.5rem); }
-  .disc__name { display: flex; flex-direction: column; font-size: clamp(2.2rem, 3.5vw, 3.8rem); }
+  .disc__name { display: flex; flex-direction: column; font-size: clamp(1.76rem, 2.8vw, 3.04rem); }
   .disc__specs { display: grid; gap: 0.9rem; margin-top: auto; opacity: 0; transition: opacity 0.7s 1.4s; }
   :global(.is-shown) .disc__specs { opacity: 1; }
   :global(html:not(.js)) .disc__specs { opacity: 1; }

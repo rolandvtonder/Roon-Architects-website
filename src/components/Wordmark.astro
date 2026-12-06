@@ -1,29 +1,26 @@
 ---
 /**
- * ROON in condensed serif over a wide-grotesque byline, with Alvin's
- * self-portrait as the signature mark.
+ * Alvin's logo: ROON with the two overlapping O's, "Argitekte - Architects",
+ * the blue block mark and his SACAP / SAIA numbers. Both colourings are
+ * rendered; the parent decides which shows (.wm-light on dark grounds,
+ * .wm-dark on whitewash). Built by scripts/build-logo.cjs.
  */
 import { Image } from 'astro:assets';
-import mark from '../assets/brand/alvin-mark.jpg';
-interface Props { size?: 'sm' | 'lg'; withMark?: boolean; }
-const { size = 'sm', withMark = true } = Astro.props;
+import light from '../assets/brand/roon-logo-light.png';
+import dark from '../assets/brand/roon-logo-dark.png';
+interface Props { size?: 'sm' | 'lg'; tone?: 'light' | 'dark'; alt?: string; }
+const { size = 'sm', tone = 'light', alt = '' } = Astro.props;
+const h = size === 'lg' ? 96 : 44;
+const w = Math.round((h * light.width) / light.height);
 ---
-<span class:list={['wordmark', size]}>
-  {withMark && (
-    <Image src={mark} alt="" width={size === 'lg' ? 112 : 72} height={size === 'lg' ? 112 : 72} class="wordmark__mark" loading="eager" />
-  )}
-  <span class="wordmark__text">
-    <span class="wordmark__name">Roon</span>
-    <span class="wordmark__by">Argitekte · Architects</span>
-  </span>
+<span class:list={['wordmark', size, `tone-${tone}`]}>
+  <Image src={light} alt={tone === 'light' ? alt : ''} width={w} height={h} densities={[1, 2]} class="wm-light" loading="eager" />
+  <Image src={dark} alt={tone === 'dark' ? alt : ''} width={w} height={h} densities={[1, 2]} class="wm-dark" loading="eager" />
 </span>
 <style>
-  .wordmark { display: inline-flex; align-items: center; gap: 0.7rem; color: inherit; }
-  .wordmark__mark { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1.5px rgb(255 255 255 / 0.6); }
-  .lg .wordmark__mark { width: 56px; height: 56px; }
-  .wordmark__text { display: flex; flex-direction: column; line-height: 1; }
-  .wordmark__name { font-family: var(--font-serif); text-transform: uppercase; font-size: 1.6rem; letter-spacing: 0.08em; line-height: 0.85; }
-  .lg .wordmark__name { font-size: 2.4rem; }
-  .wordmark__by { font-family: var(--font-wide); font-variation-settings: 'wdth' 125, 'wght' 450; font-size: 0.55rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.8; margin-top: 0.3rem; }
-  .lg .wordmark__by { font-size: 0.65rem; }
+  .wordmark { display: inline-flex; align-items: center; line-height: 0; }
+  .wordmark img { height: 44px; width: auto; }
+  .lg img { height: clamp(64px, 8vw, 96px); }
+  .tone-light .wm-dark, .tone-dark .wm-light { display: none; }
+  @media (max-width: 420px) { .sm img { height: 36px; } }
 </style>

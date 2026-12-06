@@ -17,25 +17,26 @@ const { lang } = Astro.props;
 const L = (p: T) => p[lang];
 
 const frames: { k: ImageKey; caption: T }[] = [
-  { k: 'huis-braak-veranda-sea-view', caption: { en: 'House Braak · Paternoster', af: 'Huis Braak · Paternoster' } },
+  { k: 'paternoster-rocks-house-veranda-sea-view', caption: { en: 'House on the Paternoster Rocks', af: 'Huis op die Paternoster-rotse' } },
   { k: 'paternoster-brewery-exterior', caption: { en: 'Paternoster Brewery', af: 'Paternoster-brouery' } },
   { k: 'royal-bafokeng-2010-canopy', caption: { en: 'Royal Bafokeng Stadium · Phokeng', af: 'Royal Bafokeng-stadion · Phokeng' } },
-  { k: 'huis-hardekool-exterior', caption: { en: 'Huis Hardekool · Stellenbosch', af: 'Huis Hardekool · Stellenbosch' } },
-  { k: 'huis-braak-exterior', caption: { en: 'House Braak · Paternoster', af: 'Huis Braak · Paternoster' } },
+  { k: 'stellenbosch-forest-house-exterior', caption: { en: 'Stellenbosch House in the Forest', af: 'Stellenbosch-huis in die bos' } },
+  { k: 'paternoster-rocks-house-exterior', caption: { en: 'House on the Paternoster Rocks', af: 'Huis op die Paternoster-rotse' } },
 ];
 
 const heroLines: { t: T; i?: boolean }[] = [
-  { t: { en: 'Shaped by', af: 'Gevorm deur' } },
-  { t: { en: 'the sea,', af: 'die see,' }, i: true },
-  { t: { en: 'built to', af: 'gebou om' } },
-  { t: { en: 'last.', af: 'te hou.' }, i: true },
+  /* Alvin's line: "Ontwerp met plek en omgewing as bepalende faktore". */
+  { t: { en: 'Designed with', af: 'Ontwerp met' } },
+  { t: { en: 'place and environment', af: 'plek en omgewing' }, i: true },
+  { t: { en: 'as the deciding', af: 'as bepalende' } },
+  { t: { en: 'factors', af: 'faktore' }, i: true },
 ];
 
 const cards: { k: ImageKey; route: RouteKey; label: [T, T] }[] = [
-  { k: 'huis-braak-living-room', route: 'residential', label: [{ en: 'Houses &', af: 'Huise &' }, { en: 'villages', af: 'dorpe' }] },
+  { k: 'paternoster-rocks-house-living-room', route: 'residential', label: [{ en: 'Houses &', af: 'Huise &' }, { en: 'villages', af: 'dorpe' }] },
   { k: 'royal-bafokeng-bowl', route: 'sports', label: [{ en: 'Sports &', af: 'Sport &' }, { en: 'leisure', af: 'ontspanning' }] },
   { k: 'paternoster-brewery-tasting-room', route: 'commercial', label: [{ en: 'Commerce &', af: 'Handel &' }, { en: 'institutions', af: 'instellings' }] },
-  { k: 'huis-hardekool-site-steel', route: 'journal', label: [{ en: 'On', af: 'Op die' }, { en: 'site', af: 'terrein' }] },
+  { k: 'stellenbosch-forest-house-site-steel', route: 'journal', label: [{ en: 'On', af: 'Op die' }, { en: 'site', af: 'terrein' }] },
 ];
 
 const years = yearsInArchitecture();
@@ -72,8 +73,8 @@ const pos = (y: number) => ((y - business.graduated) / (now - business.graduated
           <div class="g1__copy">
             <p data-reveal style="--d:.5s">
               {lang === 'en'
-                ? 'Alvin Roon has been designing houses, stadiums and places to gather for more than fifty years — today from a one-person practice in Paternoster, on South Africa’s West Coast.'
-                : 'Alvin Roon ontwerp al meer as vyftig jaar huise, stadions en plekke om saam te kom — vandag vanuit ’n eenmanpraktyk in Paternoster aan Suid-Afrika se Weskus.'}
+                ? 'Alvin Roon has been designing a wide range of buildings for more than fifty years — stadiums, laboratories, institutional, residential and commercial buildings, offices and factories.'
+                : 'Alvin Roon ontwerp al meer as vyftig jaar ’n wye verskeidenheid geboue — stadions, laboratoriums, institusionele, residensiële en kommersiële geboue, kantore en fabrieke.'}
             </p>
             <div class="g1__btns" data-reveal style="--d:.62s">
               <a class="btn btn-light" href={href('projects', lang)}>{UI.viewProjects[lang]}</a>
@@ -99,7 +100,7 @@ const pos = (y: number) => ((y - business.graduated) / (now - business.graduated
             </p>
             <div class="g1__rule" aria-hidden="true"></div>
             <dl class="g1__reads">
-              <div><dd class="display"><span data-count="40000">40&nbsp;000</span></dd><dt class="label">{lang === 'en' ? 'Stadium seats' : 'Stadionsitplekke'}</dt></div>
+              <div><dd class="display"><span data-count="45000">45&nbsp;000</span></dd><dt class="label">{lang === 'en' ? 'Stadium seats' : 'Stadionsitplekke'}</dt></div>
               <div><dd class="display"><span data-count="3">3</span></dd><dt class="label">{lang === 'en' ? 'Design awards' : 'Ontwerptoekennings'}</dt></div>
               <div><dd class="display">EN · AF</dd><dt class="label">{lang === 'en' ? 'Languages' : 'Tale'}</dt></div>
             </dl>
@@ -130,8 +131,8 @@ const pos = (y: number) => ((y - business.graduated) / (now - business.graduated
           </h2>
           <p class="g2__p" data-reveal style="--d:.2s">
             {lang === 'en'
-              ? 'From fishing-village proportions in Paternoster to a 40 000-seat stadium in Phokeng — every building shaped by its place, its people and its budget.'
-              : 'Van vissersdorp-verhoudings in Paternoster tot ’n stadion met 40 000 sitplekke in Phokeng — elke gebou gevorm deur sy plek, sy mense en sy begroting.'}
+              ? 'From fishing-village proportions in Paternoster to a 45 000-seat stadium in Phokeng — every building shaped by its place, its people and its budget.'
+              : 'Van vissersdorp-verhoudings in Paternoster tot ’n stadion met 45 000 sitplekke in Phokeng — elke gebou gevorm deur sy plek, sy mense en sy begroting.'}
           </p>
         </div>
       </div>
@@ -194,8 +195,7 @@ const pos = (y: number) => ((y - business.graduated) / (now - business.graduated
 
   /* ============ group 1 ============ */
   .g1__inner { min-height: 100svh; display: flex; flex-direction: column; justify-content: space-between; padding-top: clamp(5.5rem, 13vh, 9.5rem); padding-bottom: clamp(1.5rem, 5vh, 4rem); }
-  .g1__h { font-size: clamp(2.8rem, min(8.4vw, 11.5vh), 9.2rem); line-height: 0.92; text-shadow: 0 4px 30px rgb(0 0 0 / 0.25); }
-  .g1__h .mask:nth-child(3) { padding-left: 1.2em; }
+  .g1__h { font-size: clamp(1.9rem, min(5.4vw, 8.4vh), 6.2rem); line-height: 0.92; text-shadow: 0 4px 30px rgb(0 0 0 / 0.25); }
   .g1__eyebrow { display: block; margin-bottom: 1.25rem; font-size: 0.72rem; line-height: 1.4; text-shadow: none; color: rgb(255 255 255 / 0.85); }
   .g1__foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; margin-top: 2rem; }
   .g1__copy { max-width: 28rem; }
@@ -207,7 +207,7 @@ const pos = (y: number) => ((y - business.graduated) / (now - business.graduated
   .g1__card { flex: none; width: 27rem; border-radius: 44px; padding: 2rem 2.25rem 1.75rem; }
   .g1__card-top { display: flex; justify-content: space-between; align-items: flex-start; }
   .g1__card-k { font-size: 1rem; line-height: 1.35; color: rgb(255 255 255 / 0.88); }
-  .g1__card-v { font-size: 4.2rem; line-height: 0.8; }
+  .g1__card-v { font-size: 3.36rem; line-height: 0.8; }
   .g1__track { position: relative; height: 5px; margin-top: 1.4rem; border-radius: 999px; background: rgb(255 255 255 / 0.16); }
   .g1__track-fill { position: absolute; inset: 0; border-radius: 999px; background: var(--color-red-ink); box-shadow: 0 0 14px rgb(236 102 80 / 0.7); transform-origin: left; transform: scaleX(1); transition: transform 1.8s var(--ease-silk) 0.5s; }
   :global(.js) .g1__card:not(:global(.is-in)) .g1__track-fill { transform: scaleX(0); }
@@ -242,7 +242,7 @@ const pos = (y: number) => ((y - business.graduated) / (now - business.graduated
   }
   .g2__link:hover .g2__go { background: var(--color-red); border-color: var(--color-red); transform: rotate(-45deg); }
   .g2__copy { margin-top: 2rem; text-align: center; }
-  .g2__h { font-size: clamp(2.8rem, min(7vw, 11vh), 6.8rem); }
+  .g2__h { font-size: clamp(2.24rem, min(5.6vw, 8.8vh), 5.44rem); }
   .g2__h .mask { display: inline-block; margin-inline: 0.12em; }
   .g2__p { max-width: 40rem; margin: 1.25rem auto 0; font-size: clamp(1rem, 1.5vw, 1.3rem); line-height: 1.5; color: rgb(255 255 255 / 0.86); }
 
@@ -250,7 +250,7 @@ const pos = (y: number) => ((y - business.graduated) / (now - business.graduated
   .g3__inner { min-height: 100svh; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 2rem 4rem; padding-top: 6rem; padding-bottom: clamp(3rem, 12vh, 7rem); }
   .g3__left { flex: 1 1 26rem; }
   .g3__rule { display: block; width: 56px; height: 2px; background: var(--color-red-ink); margin-bottom: 1.5rem; }
-  .g3__h { font-size: clamp(2.6rem, min(5.6vw, 9vh), 5.6rem); }
+  .g3__h { font-size: clamp(2.08rem, min(4.48vw, 7.2vh), 4.48rem); }
   .g3__right { flex: 0 1 30rem; }
   .g3__right p { color: rgb(255 255 255 / 0.8); line-height: 1.75; }
   .g3__link { margin-top: 1.5rem; min-height: 44px; color: #fff; }
@@ -303,7 +303,6 @@ const pos = (y: number) => ((y - business.graduated) / (now - business.graduated
   @media (max-width: 640px) {
     /* clear the floating WhatsApp box */
     .g1__inner, .g3__inner { padding-bottom: 6rem; }
-    .g1__h .mask:nth-child(3) { padding-left: 0.5em; }
     .g2__link { border-radius: 24px; }
     .g2__label { left: 0.9rem; top: 1rem; }
     .g2__go { right: 0.6rem; top: 0.6rem; width: 2.4rem; }

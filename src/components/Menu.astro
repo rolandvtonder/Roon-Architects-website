@@ -55,10 +55,6 @@ const sub: RouteKey[] = ['residential', 'sports', 'commercial'];
           <dt class="label">{UI.mobile[lang]}</dt>
           <dd><a href={`tel:${business.phones.mobile.e164}`}>{business.phones.mobile.display}</a></dd>
         </div>
-        <div>
-          <dt class="label">{UI.office[lang]}</dt>
-          <dd><a href={`tel:${business.phones.office.e164}`}>{business.phones.office.display}</a></dd>
-        </div>
       </dl>
       <a class="menu__social label" href={business.facebook} target="_blank" rel="noopener">
         <Icon name="facebook" size={16} /> Facebook
@@ -106,7 +102,7 @@ const sub: RouteKey[] = ['residential', 'sports', 'commercial'];
     position: relative;
     display: inline-block;
     padding: 0.15rem 0;
-    font-size: clamp(2.2rem, 6vw, 3.4rem);
+    font-size: clamp(1.76rem, 4.8vw, 2.72rem);
     color: var(--color-ink);
     transition: opacity 0.3s;
   }
