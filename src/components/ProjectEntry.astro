@@ -7,11 +7,12 @@
  */
 import Img from './Img.astro';
 import Gallery from './Gallery.astro';
-import type { Project } from '../data/projects';
+import { langAttr, say, type Project } from '../data/projects';
 import type { Lang } from '../i18n/routes';
 import { UI } from '../i18n/ui';
 interface Props { project: Project; lang: Lang; n: number; }
 const { project: p, lang, n } = Astro.props;
+const L = say(p, lang);
 const major = p.images.length >= 4;
 const [lead, ...rest] = p.images;
 const num = String(n).padStart(2, '0');
@@ -25,20 +26,20 @@ const num = String(n).padStart(2, '0');
   <div class="entry__body">
     <header class="entry__head" data-reveal>
       <span class="entry__num label" aria-hidden="true">{num}</span>
-      <h2 id={`${p.id}-h`} class="display entry__h">{p.name[lang]}</h2>
+      <h2 id={`${p.id}-h`} class="display entry__h" lang={langAttr(p, lang)}>{p.name[L]}</h2>
       <dl class="entry__meta">
-        <div><dt class="label">{UI.place[lang]}</dt><dd>{p.place[lang]}</dd></div>
+        <div><dt class="label">{UI.place[lang]}</dt><dd lang={langAttr(p, lang)}>{p.place[L]}</dd></div>
         <div><dt class="label">{UI.year[lang]}</dt><dd>{p.year}</dd></div>
         <div><dt class="label">{UI.architect[lang]}</dt><dd>{p.credit}</dd></div>
       </dl>
     </header>
-    <div class="entry__text prose-roon" data-reveal style="--d:.1s">
-      <p class="entry__summary">{p.summary[lang]}</p>
-      {p.body?.map((b) => <p>{b[lang]}</p>)}
-      {p.status && <p class="entry__status">{p.status[lang]}</p>}
+    <div class="entry__text prose-roon" data-reveal style="--d:.1s" lang={langAttr(p, lang)}>
+      <p class="entry__summary">{p.summary[L]}</p>
+      {p.body?.map((b) => <p>{b[L]}</p>)}
+      {p.status && <p class="entry__status">{p.status[L]}</p>}
       {p.awards && (
         <ul class="entry__awards" aria-label={lang === 'en' ? 'Awards' : 'Toekennings'}>
-          {p.awards.map((a) => <li class="label label-strong">{a[lang]}</li>)}
+          {p.awards.map((a) => <li class="label label-strong">{a[L]}</li>)}
         </ul>
       )}
     </div>

@@ -1,4 +1,4 @@
-import type { T } from '../i18n/routes';
+import type { Lang, T } from '../i18n/routes';
 import type { ImageKey } from './images';
 
 /**
@@ -13,6 +13,12 @@ export type Category = 'residential' | 'sports' | 'commercial';
 export type Project = {
   id: string;
   category: Category;
+  /**
+   * The language this project is shown in. The site is one mixed-language
+   * site: Alvin wrote some captions in Afrikaans and some in English, and
+   * each project keeps the language he chose. Default: the page language.
+   */
+  lang?: Lang;
   name: T;
   place: T;
   year: string;
@@ -59,6 +65,7 @@ export const projects: Project[] = [
   },
   {
     id: 'royal-bafokeng-sports-palace',
+    lang: 'af',
     category: 'sports',
     name: { en: 'Royal Bafokeng Sports Palace', af: 'Royal Bafokeng-sportpaleis' },
     place: { en: 'Phokeng, North West', af: 'Phokeng, Noordwes' },
@@ -89,6 +96,7 @@ export const projects: Project[] = [
   /* ----------------------------------------------------------- residential */
   {
     id: 'paternoster-rocks-house',
+    lang: 'af',
     category: 'residential',
     name: { en: 'House on the Paternoster Rocks', af: 'Huis op die Paternoster-rotse' },
     place: { en: 'Paternoster', af: 'Paternoster' },
@@ -109,6 +117,7 @@ export const projects: Project[] = [
   },
   {
     id: 'stellenbosch-forest-house',
+    lang: 'af',
     category: 'residential',
     name: { en: 'Stellenbosch House in the Forest', af: 'Stellenbosch-huis in die bos' },
     place: { en: 'Stellenbosch', af: 'Stellenbosch' },
@@ -123,6 +132,7 @@ export const projects: Project[] = [
   },
   {
     id: 'paternoster-fisherman-house',
+    lang: 'af',
     category: 'residential',
     name: { en: 'Paternoster Fisherman’s House', af: 'Paternoster-vissermanshuis' },
     place: { en: 'Paternoster', af: 'Paternoster' },
@@ -162,6 +172,7 @@ export const projects: Project[] = [
   },
   {
     id: 'old-fishery-managers-house',
+    lang: 'af',
     category: 'residential',
     name: { en: 'Old Fishery Manager’s House', af: 'Ou vissery-bestuurder se huis' },
     place: { en: 'Paternoster', af: 'Paternoster' },
@@ -207,6 +218,7 @@ export const projects: Project[] = [
   },
   {
     id: 'house-on-the-garden-route',
+    lang: 'af',
     category: 'residential',
     name: { en: 'House on the Garden Route', af: 'Huis in die Tuinroete' },
     place: { en: 'Nature’s Valley', af: 'Nature’s Valley' },
@@ -220,6 +232,7 @@ export const projects: Project[] = [
   },
   {
     id: 'bushveld-on-the-highveld',
+    lang: 'af',
     category: 'residential',
     name: { en: 'Bushveld on the Highveld', af: 'Bosveld op die Hoëveld' },
     place: { en: 'Witbank', af: 'Witbank' },
@@ -259,6 +272,7 @@ export const projects: Project[] = [
   },
   {
     id: 'pretoria-houses',
+    lang: 'af',
     category: 'residential',
     name: { en: 'Pretoria Houses', af: 'Pretoria-huise' },
     place: { en: 'Pretoria', af: 'Pretoria' },
@@ -292,6 +306,7 @@ export const projects: Project[] = [
   },
   {
     id: 'jacobsbaai-business-centre',
+    lang: 'af',
     category: 'commercial',
     name: { en: 'Jacobsbaai Business Centre', af: 'Jacobsbaai-besigheidsentrum' },
     place: { en: 'Jacobsbaai', af: 'Jacobsbaai' },
@@ -331,6 +346,7 @@ export const projects: Project[] = [
   },
   {
     id: 'roodeplaat-research-laboratories',
+    lang: 'af',
     category: 'commercial',
     name: { en: 'Roodeplaat Research Laboratories', af: 'Roodeplaat-navorsingslaboratoriums' },
     place: { en: 'Near Pretoria', af: 'Naby Pretoria' },
@@ -343,6 +359,11 @@ export const projects: Project[] = [
     images: ['roodeplaat-research-laboratories', 'roodeplaat-research-laboratories-brick'],
   },
 ];
+
+/** The language a project's text is shown in on a page in `lang`. */
+export const say = (p: Project, lang: Lang): Lang => p.lang ?? lang;
+/** A `lang` attribute for the project's text, when it differs from the page. */
+export const langAttr = (p: Project, lang: Lang) => (say(p, lang) !== lang ? say(p, lang) : undefined);
 
 export const byCategory = (c: Category) => projects.filter((p) => p.category === c);
 export const featured = () => projects.filter((p) => p.featured);

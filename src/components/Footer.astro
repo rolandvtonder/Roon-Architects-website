@@ -10,11 +10,11 @@ import Wordmark from './Wordmark.astro';
 import { Image } from 'astro:assets';
 import logoLight from '../assets/brand/roon-logo-light.png';
 import { business, mapsLink, whatsappLink } from '../data/site';
-import { href, other, type Lang, type RouteKey } from '../i18n/routes';
+import { href, type Lang, type RouteKey } from '../i18n/routes';
 import { LABEL, UI } from '../i18n/ui';
 
 interface Props { lang: Lang; route: RouteKey; }
-const { lang, route } = Astro.props;
+const { lang } = Astro.props;
 const year = new Date().getFullYear();
 const a = business.address;
 
@@ -22,7 +22,6 @@ const columns: { head: string; links: RouteKey[] }[] = [
   { head: lang === 'en' ? 'Projects' : 'Projekte', links: ['projects', 'residential', 'sports', 'commercial'] },
   { head: lang === 'en' ? 'Practice' : 'Praktyk', links: ['about', 'services', 'journal', 'contact'] },
 ];
-const alt = other(lang);
 ---
 <footer class="footer">
   <div class="footer__panel">
@@ -87,7 +86,6 @@ const alt = other(lang);
 
     <div class="footer__legal">
       <span>© {year} {lang === 'en' ? business.name : business.nameAf}. {UI.rights[lang]}</span>
-      <a href={href(route, alt)} hreflang={alt} lang={alt}>{UI.switchTo[lang]}</a>
     </div>
 
     <div class="footer__mark" aria-hidden="true">

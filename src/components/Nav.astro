@@ -6,7 +6,7 @@
  * so it fades out with the tint.
  */
 import Wordmark from './Wordmark.astro';
-import { href, other, type Lang, type RouteKey } from '../i18n/routes';
+import { href, type Lang, type RouteKey } from '../i18n/routes';
 import { NAV, UI } from '../i18n/ui';
 
 interface Props { lang: Lang; route: RouteKey; }
@@ -14,7 +14,6 @@ const { lang, route } = Astro.props;
 const centre = NAV.filter((n) => n.key !== 'home');
 const isCurrent = (key: RouteKey) =>
   key === route || (key === 'projects' && ['residential', 'sports', 'commercial'].includes(route));
-const alt = other(lang);
 ---
 <header class="nav" data-nav>
   <div class="nav__ground" aria-hidden="true"></div>
@@ -31,9 +30,6 @@ const alt = other(lang);
     </ul>
   </nav>
   <div class="nav__actions">
-    <a href={href(route, alt)} hreflang={alt} lang={alt} class="nav__lang label" aria-label={UI.switchTo[lang]}>
-      <span aria-hidden="true"><span class:list={{ on: lang === 'en' }}>EN</span> / <span class:list={{ on: lang === 'af' }}>AF</span></span>
-    </a>
     <button
       type="button"
       class="nav__menu label"

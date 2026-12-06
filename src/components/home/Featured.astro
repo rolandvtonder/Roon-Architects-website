@@ -2,7 +2,7 @@
 /** Selected work: four projects, alternating sides, photos wiping in. */
 import Img from '../Img.astro';
 import Icon from '../Icon.astro';
-import { projects } from '../../data/projects';
+import { langAttr, projects, say } from '../../data/projects';
 import { href, type Lang } from '../../i18n/routes';
 import { UI } from '../../i18n/ui';
 interface Props { lang: Lang; }
@@ -23,11 +23,11 @@ const route = { residential: 'residential', sports: 'sports', commercial: 'comme
           <Img k={p.images[0]} lang={lang} sizes="(min-width: 1024px) 58vw, 100vw" decorative />
         </a>
         <div class="feat__text" data-reveal style="--d:.15s">
-          <span class="label feat__num">0{i + 1} — {p.place[lang]}, {p.year}</span>
-          <h3 class="display feat__name"><a href={`${href(route[p.category], lang)}#${p.id}`}>{p.name[lang]}</a></h3>
-          <p>{p.summary[lang]}</p>
-          {p.awards && <p class="label label-strong feat__award">{p.awards[0][lang]}</p>}
-          <a class="link-arrow label label-strong feat__more" href={`${href(route[p.category], lang)}#${p.id}`} aria-label={`${UI.viewProject[lang]}: ${p.name[lang]}`}>
+          <span class="label feat__num">0{i + 1} — {p.place[say(p, lang)]}, {p.year}</span>
+          <h3 class="display feat__name" lang={langAttr(p, lang)}><a href={`${href(route[p.category], lang)}#${p.id}`}>{p.name[say(p, lang)]}</a></h3>
+          <p lang={langAttr(p, lang)}>{p.summary[say(p, lang)]}</p>
+          {p.awards && <p class="label label-strong feat__award">{p.awards[0][say(p, lang)]}</p>}
+          <a class="link-arrow label label-strong feat__more" href={`${href(route[p.category], lang)}#${p.id}`} aria-label={`${UI.viewProject[lang]}: ${p.name[say(p, lang)]}`}>
             {UI.viewProject[lang]} <Icon name="arrow" />
           </a>
         </div>

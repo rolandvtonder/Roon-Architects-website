@@ -5,7 +5,13 @@
  */
 
 export type Lang = 'en' | 'af';
-export const LANGS: Lang[] = ['en', 'af'];
+/**
+ * Published languages. Alvin asked for one mixed-language site (English,
+ * with his Afrikaans captions where he wrote them in Afrikaans), so only the
+ * English set of pages is built. The Afrikaans copy is kept in the data:
+ * add 'af' back here, and restore src/pages/af/, to publish both again.
+ */
+export const LANGS: Lang[] = ['en'];
 
 export type RouteKey =
   | 'home'

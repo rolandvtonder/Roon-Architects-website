@@ -17,11 +17,11 @@ const { lang } = Astro.props;
 const L = (p: T) => p[lang];
 
 const frames: { k: ImageKey; caption: T }[] = [
-  { k: 'paternoster-rocks-house-veranda-sea-view', caption: { en: 'House on the Paternoster Rocks', af: 'Huis op die Paternoster-rotse' } },
+  { k: 'paternoster-rocks-house-veranda-sea-view', caption: { en: 'Huis op die Paternoster-rotse', af: 'Huis op die Paternoster-rotse' } },
   { k: 'paternoster-brewery-exterior', caption: { en: 'Paternoster Brewery', af: 'Paternoster-brouery' } },
   { k: 'royal-bafokeng-2010-canopy', caption: { en: 'Royal Bafokeng Stadium · Phokeng', af: 'Royal Bafokeng-stadion · Phokeng' } },
-  { k: 'stellenbosch-forest-house-exterior', caption: { en: 'Stellenbosch House in the Forest', af: 'Stellenbosch-huis in die bos' } },
-  { k: 'paternoster-rocks-house-exterior', caption: { en: 'House on the Paternoster Rocks', af: 'Huis op die Paternoster-rotse' } },
+  { k: 'stellenbosch-forest-house-exterior', caption: { en: 'Stellenbosch-huis in die bos', af: 'Stellenbosch-huis in die bos' } },
+  { k: 'paternoster-rocks-house-exterior', caption: { en: 'Huis op die Paternoster-rotse', af: 'Huis op die Paternoster-rotse' } },
 ];
 
 const heroLines: { t: T; i?: boolean }[] = [
@@ -66,7 +66,7 @@ const pos = (y: number) => ((y - business.graduated) / (now - business.graduated
             <span class="mask"><span style="--d:0s">{lang === 'en' ? 'Roon Architects — architect in Paternoster, West Coast' : 'Roon Argitekte — argitek in Paternoster, Weskus'}</span></span>
           </span>
           {heroLines.map((l, i) => (
-            <span class:list={['mask', { it: l.i }]}><span style={`--d:${(0.12 + i * 0.09).toFixed(2)}s`}>{L(l.t)}</span></span>
+            <span class:list={['mask', { it: l.i }]} lang="af"><span style={`--d:${(0.12 + i * 0.09).toFixed(2)}s`}>{l.t.af}</span></span>
           ))}
         </h1>
         <div class="g1__foot">

@@ -20,7 +20,7 @@ export type JournalEntry = {
 export const journal: JournalEntry[] = [
   {
     id: 'paternoster-rocks-house-on-site',
-    title: { en: 'House on the Paternoster Rocks — on site', af: 'Huis op die Paternoster-rotse — op die terrein' },
+    title: { en: 'Huis op die Paternoster-rotse — on site', af: 'Huis op die Paternoster-rotse — op die terrein' },
     place: { en: 'Paternoster', af: 'Paternoster' },
     period: '2021',
     projectId: 'paternoster-rocks-house',
@@ -73,7 +73,7 @@ export const journal: JournalEntry[] = [
   },
   {
     id: 'stellenbosch-forest-house-on-site',
-    title: { en: 'Stellenbosch House in the Forest — on site', af: 'Stellenbosch-huis in die bos — op die terrein' },
+    title: { en: 'Stellenbosch-huis in die bos — on site', af: 'Stellenbosch-huis in die bos — op die terrein' },
     place: { en: 'Stellenbosch', af: 'Stellenbosch' },
     period: '2018 – 2021',
     projectId: 'stellenbosch-forest-house',

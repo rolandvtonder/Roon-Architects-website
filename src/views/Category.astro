@@ -4,7 +4,7 @@ import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import ProjectEntry from '../components/ProjectEntry.astro';
 import Icon from '../components/Icon.astro';
-import { byCategory, type Category } from '../data/projects';
+import { byCategory, langAttr, say, type Category } from '../data/projects';
 import { SITE_URL, withBase } from '../data/site';
 import { photo, type ImageKey } from '../data/images';
 import { href, ROUTES, type Lang, type RouteKey } from '../i18n/routes';
@@ -15,10 +15,10 @@ const { lang, cat } = Astro.props;
 const route: RouteKey = cat;
 const list = byCategory(cat);
 
-const hero: Record<Category, { image: ImageKey; lines: { en: { t: string; i?: boolean }[]; af: { t: string; i?: boolean }[] }; lede: { en: string; af: string }; position?: string }> = {
+const hero: Record<Category, { image: ImageKey; lines: { en: { t: string; i?: boolean; lang?: string }[]; af: { t: string; i?: boolean; lang?: string }[] }; lede: { en: string; af: string }; position?: string }> = {
   residential: {
     image: 'paternoster-rocks-house-exterior',
-    lines: { en: [{ t: 'Houses from Limpopo' }, { t: 'to the Cape', i: true }], af: [{ t: 'Huise van Limpopo' }, { t: 'tot in die Kaap', i: true }] },
+    lines: { en: [{ t: 'Huise van Limpopo', lang: 'af' }, { t: 'tot in die Kaap', i: true, lang: 'af' }], af: [{ t: 'Huise van Limpopo' }, { t: 'tot in die Kaap', i: true }] },
     lede: {
       en: 'Homes from Pretoria to the Garden Route and the West Coast — whitewash and thatch in Paternoster, steel and stone in Stellenbosch, brick and garden courtyards in the north.',
       af: 'Huise van Pretoria tot die Tuinroete en die Weskus — witkalk en grasdak in Paternoster, staal en klip in Stellenbosch, baksteen en tuinbinnehowe in die noorde.',
@@ -58,13 +58,14 @@ const schema = [
         '@type': 'CreativeWork',
         '@id': `${url}#${p.id}`,
         url: `${url}#${p.id}`,
-        name: p.name[lang],
-        description: p.summary[lang],
+        name: p.name[say(p, lang)],
+        description: p.summary[say(p, lang)],
+        inLanguage: say(p, lang),
         dateCreated: p.year.match(/\d{4}/)![0],
-        locationCreated: { '@type': 'Place', name: p.place[lang] },
+        locationCreated: { '@type': 'Place', name: p.place[say(p, lang)] },
         creator: { '@type': 'Organization', name: p.credit },
         image: new URL(photo(p.images[0]).src.src, SITE_URL).href,
-        ...(p.awards ? { award: p.awards.map((a) => a[lang]) } : {}),
+        ...(p.awards ? { award: p.awards.map((a) => a[say(p, lang)]) } : {}),
       },
     })),
   },
@@ -77,7 +78,7 @@ const schema = [
     <nav class="toc" aria-label={lang === 'en' ? 'Projects on this page' : 'Projekte op hierdie bladsy'}>
       <ol>
         {list.map((p, i) => (
-          <li><a href={`#${p.id}`}><span class="label">{String(i + 1).padStart(2, '0')}</span> {p.name[lang]} <span class="toc__y">{p.year}</span></a></li>
+          <li><a href={`#${p.id}`}><span class="label">{String(i + 1).padStart(2, '0')}</span> <span lang={langAttr(p, lang)}>{p.name[say(p, lang)]}</span> <span class="toc__y">{p.year}</span></a></li>
         ))}
       </ol>
     </nav>

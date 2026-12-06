@@ -109,7 +109,7 @@ const graph = [
     name: business.name,
     alternateName: business.nameAf,
     publisher: { '@id': practiceId },
-    inLanguage: ['en-ZA', 'af-ZA'],
+    inLanguage: LANGS.map((l) => HTML_LANG[l]),
   },
   {
     '@type': pageType,
@@ -146,8 +146,8 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={url} />
-    {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={a.url} />)}
-    <link rel="alternate" hreflang="x-default" href={alternates[0].url} />
+    {alternates.length > 1 && alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={a.url} />)}
+    {alternates.length > 1 && <link rel="alternate" hreflang="x-default" href={alternates[0].url} />}
     <meta name="robots" content={IS_DEMO ? 'noindex, nofollow' : 'index, follow, max-image-preview:large, max-snippet:-1'} />
     <meta name="author" content={business.architect} />
     <meta name="theme-color" content="#0b161d" />
@@ -163,7 +163,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={og.alt} />
     <meta property="og:locale" content={LOCALE[lang]} />
-    <meta property="og:locale:alternate" content={LOCALE[other(lang)]} />
+    {LANGS.length > 1 && <meta property="og:locale:alternate" content={LOCALE[other(lang)]} />}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
