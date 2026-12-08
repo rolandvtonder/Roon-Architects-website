@@ -15,12 +15,13 @@ const { lang, cat } = Astro.props;
 const route: RouteKey = cat;
 const list = byCategory(cat);
 
-const hero: Record<Category, { image: ImageKey; lines: { en: { t: string; i?: boolean; lang?: string }[]; af: { t: string; i?: boolean; lang?: string }[] }; lede: { en: string; af: string }; position?: string }> = {
+const hero: Record<Category, { image: ImageKey; lines: { en: { t: string; i?: boolean; lang?: string }[]; af: { t: string; i?: boolean; lang?: string }[] }; lede: { en: string; af: string }; position?: string; textLang?: string }> = {
   residential: {
     image: 'paternoster-rocks-house-exterior',
     lines: { en: [{ t: 'Huise van Limpopo', lang: 'af' }, { t: 'tot in die Kaap', i: true, lang: 'af' }], af: [{ t: 'Huise van Limpopo' }, { t: 'tot in die Kaap', i: true }] },
+    textLang: 'af',
     lede: {
-      en: 'Homes from Pretoria to the Garden Route and the West Coast — whitewash and thatch in Paternoster, steel and stone in Stellenbosch, brick and garden courtyards in the north.',
+      en: 'Huise van Pretoria tot die Tuinroete en die Weskus — witkalk en grasdak in Paternoster, staal en klip in Stellenbosch, baksteen en tuinbinnehowe in die noorde.',
       af: 'Huise van Pretoria tot die Tuinroete en die Weskus — witkalk en grasdak in Paternoster, staal en klip in Stellenbosch, baksteen en tuinbinnehowe in die noorde.',
     },
   },
@@ -72,7 +73,7 @@ const schema = [
 ];
 ---
 <Base lang={lang} route={route} ogImage={h.image} schema={schema} pageType="CollectionPage">
-  <PageHero lang={lang} route={route} image={h.image} lines={h.lines[lang]} lede={h.lede[lang]} index={`${list.length} ${lang === 'en' ? 'projects' : 'projekte'}`} />
+  <PageHero lang={lang} route={route} image={h.image} lines={h.lines[lang]} lede={h.lede[lang]} textLang={lang === 'en' ? h.textLang : undefined} index={`${list.length} ${lang === 'en' ? 'projects' : 'projekte'}`} />
 
   <div class="paper">
     <nav class="toc" aria-label={lang === 'en' ? 'Projects on this page' : 'Projekte op hierdie bladsy'}>

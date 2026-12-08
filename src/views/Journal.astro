@@ -4,7 +4,8 @@ import PageHero from '../components/PageHero.astro';
 import Gallery from '../components/Gallery.astro';
 import Icon from '../components/Icon.astro';
 import { journal } from '../data/journal';
-import { projects } from '../data/projects';
+import { projects, say } from '../data/projects';
+import type { JournalEntry } from '../data/journal';
 import { business, SITE_URL } from '../data/site';
 import { photo } from '../data/images';
 import { href, type Lang } from '../i18n/routes';
@@ -13,13 +14,17 @@ const { lang } = Astro.props;
 const en = lang === 'en';
 const route = { residential: 'residential', sports: 'sports', commercial: 'commercial' } as const;
 const url = new URL(href('journal', lang), SITE_URL).href;
+/** A journal entry about a project Alvin captioned in Afrikaans is shown in Afrikaans. */
+const projectOf = (j: JournalEntry) => (j.projectId ? projects.find((x) => x.id === j.projectId) : undefined);
+const jl = (j: JournalEntry): Lang => { const p = projectOf(j); return p ? say(p, lang) : lang; };
 const schema = journal.map((j) => ({
   '@type': 'ImageGallery',
   '@id': `${url}#${j.id}`,
-  name: j.title[lang],
-  description: j.intro[lang],
-  locationCreated: { '@type': 'Place', name: j.place[lang] },
-  image: j.images.slice(0, 8).map((k) => ({ '@type': 'ImageObject', contentUrl: new URL(photo(k).src.src, SITE_URL).href, caption: photo(k).alt[lang] })),
+  name: j.title[jl(j)],
+  description: j.intro[jl(j)],
+  inLanguage: jl(j),
+  locationCreated: { '@type': 'Place', name: j.place[jl(j)] },
+  image: j.images.slice(0, 8).map((k) => ({ '@type': 'ImageObject', contentUrl: new URL(photo(k).src.src, SITE_URL).href, caption: photo(k).alt[jl(j)] })),
 }));
 ---
 <Base lang={lang} route="journal" ogImage="stellenbosch-forest-house-site-steel" schema={schema} pageType="CollectionPage">
@@ -35,25 +40,26 @@ const schema = journal.map((j) => ({
   <nav class="jnav" aria-label={en ? 'Journal entries' : 'Joernaalinskrywings'}>
     <ol>
       {journal.map((j, i) => (
-        <li><a href={`#${j.id}`}><span class="label">0{i + 1}</span> {j.title[lang].split(' — ')[0]}</a></li>
+        <li><a href={`#${j.id}`}><span class="label">0{i + 1}</span> <span lang={jl(j) !== lang ? jl(j) : undefined}>{j.title[jl(j)].split(' — ')[0]}</span></a></li>
       ))}
     </ol>
   </nav>
   {journal.map((j, i) => {
-    const p = j.projectId ? projects.find((x) => x.id === j.projectId) : undefined;
+    const p = projectOf(j);
+    const L = jl(j);
     return (
-      <section id={j.id} class="jr" aria-labelledby={`${j.id}-h`}>
+      <section id={j.id} class="jr" aria-labelledby={`${j.id}-h`} lang={L !== lang ? L : undefined}>
         <header class="jr__head" data-reveal>
-          <span class="label jr__meta">0{i + 1} · {j.place[lang]} · {j.period} · {j.images.length} {en ? 'photos' : 'foto’s'}</span>
-          <h2 id={`${j.id}-h`} class="display jr__h">{j.title[lang]}</h2>
-          <p>{j.intro[lang]}</p>
+          <span class="label jr__meta">0{i + 1} · {j.place[L]} · {j.period} · {j.images.length} {L === 'en' ? 'photos' : 'foto’s'}</span>
+          <h2 id={`${j.id}-h`} class="display jr__h">{j.title[L]}</h2>
+          <p>{j.intro[L]}</p>
           {p && (
             <a class="link-arrow label label-strong jr__link" href={`${href(route[p.category], lang)}#${p.id}`}>
-              {en ? 'See the finished project' : 'Sien die voltooide projek'} <Icon name="arrow" />
+              {L === 'en' ? 'See the finished project' : 'Sien die voltooide projek'} <Icon name="arrow" />
             </a>
           )}
         </header>
-        <Gallery lang={lang} images={j.images} group={j.id} dark />
+        <Gallery lang={L} images={j.images} group={j.id} dark />
       </section>
     );
   })}

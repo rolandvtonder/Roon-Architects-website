@@ -16,9 +16,11 @@ interface Props {
   lines: Line[];
   lede: string;
   index?: string;
+  /** Language of the headline and lede when it differs from the page. */
+  textLang?: string;
   position?: string;
 }
-const { lang, route, image, lines, lede, index, position = 'center' } = Astro.props;
+const { lang, route, image, lines, lede, index, position = 'center', textLang } = Astro.props;
 ---
 <section class="phero" data-page-hero>
   <div class="phero__stage" data-page-hero-stage>
@@ -28,7 +30,7 @@ const { lang, route, image, lines, lede, index, position = 'center' } = Astro.pr
   <div class="phero__copy">
     <Breadcrumbs lang={lang} route={route} />
     <Lines as="h1" lines={lines} class="phero__h" delay={0.1} />
-    <p class="phero__lede" data-reveal style="--d:.45s">{lede}</p>
+    <p class="phero__lede" data-reveal style="--d:.45s" lang={textLang}>{lede}</p>
   </div>
   {index && <span class="phero__index label" aria-hidden="true">{index}</span>}
 </section>

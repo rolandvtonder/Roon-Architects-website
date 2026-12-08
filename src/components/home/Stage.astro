@@ -62,8 +62,8 @@ const pos = (y: number) => ((y - business.graduated) / (now - business.graduated
     <div class="stage__group g1" data-group="1">
       <div class="g1__inner">
         <h1 class="g1__h display" data-reveal-group>
-          <span class="g1__eyebrow label">
-            <span class="mask"><span style="--d:0s">{lang === 'en' ? 'Roon Architects — architect in Paternoster, West Coast' : 'Roon Argitekte — argitek in Paternoster, Weskus'}</span></span>
+          <span class="g1__eyebrow label" lang="af">
+            <span class="mask"><span style="--d:0s">Roon Argitekte — argitek in Paternoster, Weskus</span></span>
           </span>
           {heroLines.map((l, i) => (
             <span class:list={['mask', { it: l.i }]} lang="af"><span style={`--d:${(0.12 + i * 0.09).toFixed(2)}s`}>{l.t.af}</span></span>

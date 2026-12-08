@@ -3,7 +3,8 @@
  * One project on its category page. Major projects (four or more photos) get
  * a full-width lead photo and a gallery; smaller ones a compact two-column
  * entry. Each has a stable #id so the projects index and the home page can
- * deep-link to it.
+ * deep-link to it. A project Alvin captioned in Afrikaans is shown wholly in
+ * Afrikaans — labels, photo captions and all — even on an English page.
  */
 import Img from './Img.astro';
 import Gallery from './Gallery.astro';
@@ -17,41 +18,41 @@ const major = p.images.length >= 4;
 const [lead, ...rest] = p.images;
 const num = String(n).padStart(2, '0');
 ---
-<article id={p.id} class:list={['entry', { major }]} aria-labelledby={`${p.id}-h`}>
+<article id={p.id} class:list={['entry', { major }]} aria-labelledby={`${p.id}-h`} lang={langAttr(p, lang)}>
   {major && (
     <div class="entry__lead" data-reveal="wipe">
-      <Img k={lead} lang={lang} sizes="(min-width: 1400px) 1300px, 100vw" />
+      <Img k={lead} lang={L} sizes="(min-width: 1400px) 1300px, 100vw" />
     </div>
   )}
   <div class="entry__body">
     <header class="entry__head" data-reveal>
       <span class="entry__num label" aria-hidden="true">{num}</span>
-      <h2 id={`${p.id}-h`} class="display entry__h" lang={langAttr(p, lang)}>{p.name[L]}</h2>
+      <h2 id={`${p.id}-h`} class="display entry__h">{p.name[L]}</h2>
       <dl class="entry__meta">
-        <div><dt class="label">{UI.place[lang]}</dt><dd lang={langAttr(p, lang)}>{p.place[L]}</dd></div>
-        <div><dt class="label">{UI.year[lang]}</dt><dd>{p.year}</dd></div>
-        <div><dt class="label">{UI.architect[lang]}</dt><dd>{p.credit}</dd></div>
+        <div><dt class="label">{UI.place[L]}</dt><dd>{p.place[L]}</dd></div>
+        <div><dt class="label">{UI.year[L]}</dt><dd>{p.year}</dd></div>
+        <div><dt class="label">{UI.architect[L]}</dt><dd>{p.credit}</dd></div>
       </dl>
     </header>
-    <div class="entry__text prose-roon" data-reveal style="--d:.1s" lang={langAttr(p, lang)}>
+    <div class="entry__text prose-roon" data-reveal style="--d:.1s">
       <p class="entry__summary">{p.summary[L]}</p>
       {p.body?.map((b) => <p>{b[L]}</p>)}
       {p.status && <p class="entry__status">{p.status[L]}</p>}
       {p.awards && (
-        <ul class="entry__awards" aria-label={lang === 'en' ? 'Awards' : 'Toekennings'}>
+        <ul class="entry__awards" aria-label={L === 'en' ? 'Awards' : 'Toekennings'}>
           {p.awards.map((a) => <li class="label label-strong">{a[L]}</li>)}
         </ul>
       )}
     </div>
     {!major && (
       <div class:list={['entry__thumbs', { pair: p.images.length > 1 }]} data-reveal style="--d:.15s">
-        <Gallery lang={lang} images={p.images} group={p.id} layout="grid" />
+        <Gallery lang={L} images={p.images} group={p.id} layout="grid" />
       </div>
     )}
   </div>
   {major && rest.length > 0 && (
     <div class="entry__gallery">
-      <Gallery lang={lang} images={rest} group={p.id} />
+      <Gallery lang={L} images={rest} group={p.id} />
     </div>
   )}
 </article>

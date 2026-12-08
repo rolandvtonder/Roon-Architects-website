@@ -22,13 +22,13 @@ const route = { residential: 'residential', sports: 'sports', commercial: 'comme
         <a class="feat__media" href={`${href(route[p.category], lang)}#${p.id}`} tabindex="-1" aria-hidden="true" data-reveal="wipe">
           <Img k={p.images[0]} lang={lang} sizes="(min-width: 1024px) 58vw, 100vw" decorative />
         </a>
-        <div class="feat__text" data-reveal style="--d:.15s">
+        <div class="feat__text" data-reveal style="--d:.15s" lang={langAttr(p, lang)}>
           <span class="label feat__num">0{i + 1} — {p.place[say(p, lang)]}, {p.year}</span>
           <h3 class="display feat__name" lang={langAttr(p, lang)}><a href={`${href(route[p.category], lang)}#${p.id}`}>{p.name[say(p, lang)]}</a></h3>
           <p lang={langAttr(p, lang)}>{p.summary[say(p, lang)]}</p>
           {p.awards && <p class="label label-strong feat__award">{p.awards[0][say(p, lang)]}</p>}
-          <a class="link-arrow label label-strong feat__more" href={`${href(route[p.category], lang)}#${p.id}`} aria-label={`${UI.viewProject[lang]}: ${p.name[say(p, lang)]}`}>
-            {UI.viewProject[lang]} <Icon name="arrow" />
+          <a class="link-arrow label label-strong feat__more" href={`${href(route[p.category], lang)}#${p.id}`} aria-label={`${UI.viewProject[say(p, lang)]}: ${p.name[say(p, lang)]}`} lang={langAttr(p, lang)}>
+            {UI.viewProject[say(p, lang)]} <Icon name="arrow" />
           </a>
         </div>
       </li>
