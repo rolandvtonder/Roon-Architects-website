@@ -21,7 +21,7 @@ const panels: { cat: Category; route: RouteKey; name: [T, T]; own: ImageKey; tin
 ];
 const stats = panels.map((p) => {
   const list = byCategory(p.cat);
-  const years = list.flatMap((x) => x.year.match(/\d{4}/g)!.map(Number));
+  const years = list.flatMap((x) => (x.year?.match(/\d{4}/g) ?? []).map(Number));
   return { count: list.length, from: Math.min(...years), to: Math.max(...years) };
 });
 ---

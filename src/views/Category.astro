@@ -62,7 +62,7 @@ const schema = [
         name: p.name[say(p, lang)],
         description: p.summary[say(p, lang)],
         inLanguage: say(p, lang),
-        dateCreated: p.year.match(/\d{4}/)![0],
+        ...(p.year ? { dateCreated: p.year.match(/\d{4}/)![0] } : {}),
         locationCreated: { '@type': 'Place', name: p.place[say(p, lang)] },
         creator: { '@type': 'Organization', name: p.credit },
         image: new URL(photo(p.images[0]).src.src, SITE_URL).href,

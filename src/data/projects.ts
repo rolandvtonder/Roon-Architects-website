@@ -21,7 +21,8 @@ export type Project = {
   lang?: Lang;
   name: T;
   place: T;
-  year: string;
+  /** Leave out when Alvin has not given a year. */
+  year?: string;
   /** The firm the project was designed under. */
   credit: string;
   summary: T;
@@ -94,6 +95,19 @@ export const projects: Project[] = [
   },
 
   /* ----------------------------------------------------------- residential */
+  {
+    id: 'buffelsbaai-house',
+    lang: 'af',
+    category: 'residential',
+    name: { en: 'Buffelsbaai House', af: 'Buffelsbaai-huis' },
+    place: { en: 'Buffelsbaai', af: 'Buffelsbaai' },
+    credit: AR,
+    summary: {
+      en: 'A holiday house with a large storage space for all the water and sea toys, and sleeping space for 18.',
+      af: 'Vakansiehuis met groot bergplek vir al die water-/see speelgoed en slaapplek vir 18.',
+    },
+    images: ['buffelsbaai-house-night', 'buffelsbaai-house-street', 'buffelsbaai-house-pergola'],
+  },
   {
     id: 'paternoster-rocks-house',
     lang: 'af',
