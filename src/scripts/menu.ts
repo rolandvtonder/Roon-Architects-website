@@ -1,7 +1,7 @@
 import { stopScroll } from './scroll';
 
 /**
- * The menu (UPDRAFT): three slabs wipe in from the right one after another —
+ * The menu: three slabs wipe in from the right one after another —
  * ink, Atlantic, whitewash — and the whitewash one stays to hold the items.
  * Hovering an item ripples it like light on water: an SVG turbulence +
  * displacement filter whose strength and phase are animated per frame.

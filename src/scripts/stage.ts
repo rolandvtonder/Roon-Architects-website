@@ -1,7 +1,7 @@
 import { clamp, lerp, onFrame, ramp, reducedMotion, scrollToY, span } from './scroll';
 
 /*
-  The home stage — Marlin's scroll-choreographed scene, rebuilt on photographs.
+  The home stage — a scroll-choreographed scene built on photographs.
 
   The wrapper is tall; its child is sticky and fills the viewport. Scroll
   progress p (0 → 1 through the wrapper) drives everything:
@@ -9,11 +9,11 @@ import { clamp, lerp, onFrame, ramp, reducedMotion, scrollToY, span } from './sc
     film      five photographs crossfade at FRAME boundaries, each with a slow
               push-in, so the stills read as one continuous camera move
     groups    three content groups travel as a vertical filmstrip with
-              parallax — they do not move as one block (Marlin's g53/g54/g55)
+              parallax — they do not move as one block
     scrims    one per group, keyed to the ink so copy never depends on the
               photo happening to be dark in the right place
     exit      over the last beat the film blurs, dims and pulls back
-              (UPDRAFT's camera move) as the page hands over to the panels
+              as the page hands over to the panels
 
   Offsets are in vh so the composition holds at every size. Without JS, or
   with reduced motion, `.stage-on` is never set and the three groups sit in

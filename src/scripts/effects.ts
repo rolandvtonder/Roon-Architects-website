@@ -1,7 +1,7 @@
 import { clamp, onFrame, reducedMotion } from './scroll';
 
 /**
- * Inner-page heroes (UPDRAFT): as you scroll on, the photograph blurs, dims
+ * Inner-page heroes: as you scroll on, the photograph blurs, dims
  * and shrinks back — a camera pulling away rather than a fade.
  */
 export function initPageHero() {
@@ -19,7 +19,7 @@ export function initPageHero() {
 }
 
 /**
- * The three discipline panels (UPDRAFT's fleet): they slide in from the right
+ * The three discipline panels: they slide in from the right
  * one after another the first time the section is seen.
  */
 export function initPanels() {

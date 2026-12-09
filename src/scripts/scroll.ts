@@ -1,7 +1,7 @@
 import Lenis from 'lenis';
 
 /**
- * One rAF loop for the whole page (UPDRAFT). Lenis advances first, then
+ * One rAF loop for the whole page. Lenis advances first, then
  * every scroll-driven module reads its own rect and writes styles directly —
  * nothing re-renders mid-scroll.
  */

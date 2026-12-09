@@ -4,10 +4,10 @@
   Roon Architects — the palette is lifted from Alvin's own "selfportret":
   the deep Atlantic behind him, the whitewash of Paternoster, fynbos sand,
   the blue-teal blocks he stands on, and the red of his shirt — used once,
-  as the only accent (Marlin's single-volt rule).
+  as the only accent.
 
   Type: Arial throughout, at the client's request — display capitals with
-  italic lines (UPDRAFT), small tracked labels (Marlin), plain reading text.
+  italic lines, small tracked labels, plain reading text.
 */
 @theme {
   --color-ink: #0b161d;
@@ -76,7 +76,7 @@ img {
 
 /* ------------------------------------------------------------ type roles */
 
-/* Condensed serif capitals, tight; italic lines lean out (UPDRAFT). */
+/* Condensed serif capitals, tight; italic lines lean out. */
 .display {
   font-family: var(--font-serif);
   font-weight: 400;
@@ -90,7 +90,7 @@ img {
   font-style: italic;
 }
 
-/* Wide grotesque micro-labels (Marlin). */
+/* Wide grotesque micro-labels. */
 .label {
   font-family: var(--font-wide);
   font-variation-settings: 'wdth' 125, 'wght' 450;
@@ -103,7 +103,7 @@ img {
   font-variation-settings: 'wdth' 125, 'wght' 650;
 }
 
-/* Small serif capitals with wide tracking, for short ledes (UPDRAFT). */
+/* Small serif capitals with wide tracking, for short ledes. */
 .caps {
   font-family: var(--font-serif);
   text-transform: uppercase;
@@ -123,7 +123,7 @@ img {
   color: var(--color-ink);
 }
 
-/* Glass over moving photography (Marlin's .glass). */
+/* Glass over moving photography. */
 .glass {
   background: linear-gradient(160deg, rgb(255 255 255 / 0.16) 0%, rgb(255 255 255 / 0.05) 100%);
   border: 1px solid rgb(255 255 255 / 0.24);
@@ -134,7 +134,7 @@ img {
   -webkit-backdrop-filter: blur(18px) saturate(120%);
 }
 
-/* Film grain over everything (UPDRAFT). */
+/* Film grain over everything. */
 .grain {
   position: fixed;
   inset: -50%;
@@ -245,7 +245,7 @@ img {
 
 /* ------------------------------------------------------------- reveals */
 
-/* Rises from behind a clip mask (Marlin's <Mask>). */
+/* Rises from behind a clip mask. */
 .mask {
   display: block;
   overflow: hidden;

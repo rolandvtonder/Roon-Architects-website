@@ -14,7 +14,7 @@ import Footer from '../components/Footer.astro';
 import Lightbox from '../components/Lightbox.astro';
 import FloatingCta from '../components/FloatingCta.astro';
 import { photo, type ImageKey } from '../data/images';
-import { business, IS_DEMO, SITE_URL, withBase, yearsInArchitecture } from '../data/site';
+import { business, IS_DEMO, SITE_URL, webCredit, withBase, yearsInArchitecture } from '../data/site';
 import { HTML_LANG, LANGS, LOCALE, other, PARENT, ROUTES, type Lang, type RouteKey } from '../i18n/routes';
 import { LABEL, META, UI } from '../i18n/ui';
 
@@ -109,6 +109,7 @@ const graph = [
     name: business.name,
     alternateName: business.nameAf,
     publisher: { '@id': practiceId },
+    creator: { '@type': 'Organization', name: webCredit.label, url: webCredit.href },
     inLanguage: LANGS.map((l) => HTML_LANG[l]),
   },
   {

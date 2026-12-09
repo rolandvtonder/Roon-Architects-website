@@ -13,6 +13,9 @@ export const withBase = (path: string) => BASE + path;
 /** Demo builds (GitHub Pages) are kept out of search engines. */
 export const IS_DEMO = import.meta.env.PUBLIC_DEMO === '1';
 
+/** Who built the website, credited in the footer. */
+export const webCredit = { label: 'Roland Web Design', href: 'https://rolandwebdesign.co.za' };
+
 export const business = {
   name: 'Roon Architects',
   nameAf: 'Roon Argitekte',

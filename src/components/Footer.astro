@@ -1,6 +1,6 @@
 ---
 /**
- * Footer (Marlin's structure): a CTA band with the WhatsApp and call actions
+ * Footer: a CTA band with the WhatsApp and call actions
  * on the right, a rule, the brand column beside three link columns, a legal
  * bar, and the oversized wordmark fading into the panel — sized by
  * measurement (data-fit), not by vw.
@@ -9,7 +9,7 @@ import Icon from './Icon.astro';
 import Wordmark from './Wordmark.astro';
 import { Image } from 'astro:assets';
 import logoLight from '../assets/brand/roon-logo-light.png';
-import { business, mapsLink, whatsappLink } from '../data/site';
+import { business, mapsLink, webCredit, whatsappLink } from '../data/site';
 import { href, type Lang, type RouteKey } from '../i18n/routes';
 import { LABEL, UI } from '../i18n/ui';
 
@@ -86,6 +86,7 @@ const columns: { head: string; links: RouteKey[] }[] = [
 
     <div class="footer__legal">
       <span>© {year} {lang === 'en' ? business.name : business.nameAf}. {UI.rights[lang]}</span>
+      <span>{lang === 'en' ? 'Website by' : 'Webtuiste deur'} <a href={webCredit.href} target="_blank" rel="noopener">{webCredit.label}</a></span>
     </div>
 
     <div class="footer__mark" aria-hidden="true">
@@ -134,7 +135,7 @@ const columns: { head: string; links: RouteKey[] }[] = [
   }
   .footer__legal a { color: rgb(255 255 255 / 0.75); min-height: 24px; }
   .footer__legal a:hover { color: #fff; }
-  /* Alvin's logo, oversized and fading into the panel (Marlin's closing wordmark). */
+  /* Alvin's logo, oversized and fading into the panel. */
   .footer__mark { margin: 1rem 0 -2%; line-height: 0; user-select: none; }
   .footer__mark img { width: 100%; height: auto; opacity: 0.22; -webkit-mask-image: linear-gradient(180deg, #000 20%, transparent 95%); mask-image: linear-gradient(180deg, #000 20%, transparent 95%); }
 </style>
