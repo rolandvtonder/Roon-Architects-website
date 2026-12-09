@@ -1,0 +1,590 @@
+{
+  "projects": [
+    {
+      "id": "royal-bafokeng-stadium-2010",
+      "category": "sports",
+      "language": "en",
+      "name": "Royal Bafokeng Stadium — 2010 World Cup upgrade",
+      "place": "Phokeng, North West",
+      "year": "2010",
+      "credit": "Roon Architects with BSP Architects Consortium",
+      "summary": "The stadium upgraded for the 2010 FIFA World Cup: an upper tier with a new roof structure.",
+      "body": [
+        "For the 2010 FIFA World Cup requirements the upgrade was designed by Roon Architects (by now in Paternoster) together with the BSP Architects Consortium — adding an upper tier with a new roof structure.",
+        "The work received an Award for Technical Excellence in 2010 for integrating the complex existing and new forms."
+      ],
+      "awards": [
+        "Award for Technical Excellence, 2010"
+      ],
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/royal-bafokeng-2010-canopy.jpg",
+          "alt": "New upper tier and roof structure of the upgraded Royal Bafokeng Stadium"
+        },
+        {
+          "image": "src/assets/img/royal-bafokeng-2010-approach.jpg",
+          "alt": "Royal Bafokeng Stadium after the 2010 FIFA World Cup upgrade"
+        },
+        {
+          "image": "src/assets/img/royal-bafokeng-2010-crowd.jpg",
+          "alt": "Crowd filling the upgraded stadium"
+        },
+        {
+          "image": "src/assets/img/royal-bafokeng-2010-fans.jpg",
+          "alt": "Fans on the concourse during a match"
+        },
+        {
+          "image": "src/assets/img/royal-bafokeng-2010-bridge.jpg",
+          "alt": "Walkway bridge under the new stand"
+        }
+      ]
+    },
+    {
+      "id": "royal-bafokeng-sports-palace",
+      "category": "sports",
+      "language": "af",
+      "name": "Royal Bafokeng-sportpaleis",
+      "place": "Phokeng, Noordwes",
+      "year": "2000",
+      "credit": "Waterston Weyer Roon Architects",
+      "summary": "Hierdie eerste fase van die stadion, voor die 2010 Wêreldbeker-opgradering.",
+      "body": [
+        "Dit het begin as sitplekke op ’n wal rondom ’n informele sokkerveld. Die stadion is beplan vir 15 000 sitplekke vir sokker en atletiek, met ’n swembadkompleks, tennis- en netbalbane.",
+        "Tydens die tenderfase het die Bafokeng-raad die sitplekke na 40 000 verhoog, wat die hoof- westelike paviljoen teenoor die groter oostelike paviljoen uit balans gebring het. Die oorspronklike ontwerp is deur Waterston Weyer Roon Argitekte."
+      ],
+      "awards": [
+        "ISAA-toekenning vir Uitnemendheid, 2000",
+        "IAKS-toekenning 2003 — Voorbeeldige Sport- en Ontspanningsfasiliteit (Duitsland)"
+      ],
+      "featured": true,
+      "photos": [
+        {
+          "image": "src/assets/img/royal-bafokeng-bowl.jpg",
+          "alt": "Die volle sitplekbak van die Royal Bafokeng-sportpaleis in Phokeng"
+        },
+        {
+          "image": "src/assets/img/royal-bafokeng-stand.jpg",
+          "alt": "Royal Bafokeng-sportpaleis: sitplekbak en staaldakkappe"
+        },
+        {
+          "image": "src/assets/img/royal-bafokeng-pavilion.jpg",
+          "alt": "Paviljoendak en atletiekbaan by die Royal Bafokeng-sportpaleis"
+        },
+        {
+          "image": "src/assets/img/royal-bafokeng-truss.jpg",
+          "alt": "Geboë staalkap van die stadiondak"
+        },
+        {
+          "image": "src/assets/img/royal-bafokeng-west-stand.jpg",
+          "alt": "Westelike pawiljoen wat oor die toegang uitstyg"
+        },
+        {
+          "image": "src/assets/img/royal-bafokeng-stair.jpg",
+          "alt": "Stadiontrap met ronde vensters"
+        },
+        {
+          "image": "src/assets/img/royal-bafokeng-concrete.jpg",
+          "alt": "Bekistingsbeton en patryspoortvensters"
+        },
+        {
+          "image": "src/assets/img/royal-bafokeng-pool.jpg",
+          "alt": "Swembadkompleks langs die stadion"
+        },
+        {
+          "image": "src/assets/img/royal-bafokeng-hall-plan.jpg",
+          "alt": "Tekening van die veeldoelige saal"
+        },
+        {
+          "image": "src/assets/img/award-isaa-excellence.jpg",
+          "alt": "Instituut van Suid-Afrikaanse Argitekte se Toekenning vir Uitnemendheid vir die Royal Bafokeng-sportpaleis"
+        },
+        {
+          "image": "src/assets/img/award-iaks-2003.jpg",
+          "alt": "IAKS-toekenning 2003 vir 'n voorbeeldige sport- en ontspanningsfasiliteit"
+        }
+      ]
+    },
+    {
+      "id": "buffelsbaai-house",
+      "category": "residential",
+      "language": "af",
+      "name": "Buffelsbaai-huis",
+      "place": "Buffelsbaai",
+      "credit": "Alvin Roon",
+      "summary": "Vakansiehuis met groot bergplek vir al die water-/see speelgoed en slaapplek vir 18.",
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/buffelsbaai-house-night.jpg",
+          "alt": "Vakansiehuis by Buffelsbaai teen skemer verlig, met glas-boonste dekke onder 'n houtpergola"
+        },
+        {
+          "image": "src/assets/img/buffelsbaai-house-street.jpg",
+          "alt": "Straatfront van die vakansiehuis by Buffelsbaai: 'n wit trappetoring tussen donkerblou staalvolumes en 'n groot bergplek onder"
+        },
+        {
+          "image": "src/assets/img/buffelsbaai-house-pergola.jpg",
+          "alt": "Deurskynende dakpanele en houtomraamde balkon tussen die donkerblou staalvolumes van die Buffelsbaai-vakansiehuis"
+        }
+      ]
+    },
+    {
+      "id": "paternoster-rocks-house",
+      "category": "residential",
+      "language": "af",
+      "name": "Huis op die Paternoster-rotse",
+      "place": "Paternoster",
+      "year": "2021",
+      "credit": "Alvin Roon",
+      "summary": "Tradisionele dik wit mure en ’n latjie-stoepdak, met ’n uitsig uit die wind sonder weerga.",
+      "body": [
+        "’n Gekombineerde dubbele skoorsteen en dakvenster is die huis se kenmerk."
+      ],
+      "featured": true,
+      "photos": [
+        {
+          "image": "src/assets/img/paternoster-rocks-house-veranda-sea-view.jpg",
+          "alt": "Oordekte stoep van die huis op die Paternoster-rotse met uitsig oor die Atlantiese Oseaan by Paternoster"
+        },
+        {
+          "image": "src/assets/img/paternoster-rocks-house-exterior.jpg",
+          "alt": "Die huis op die Paternoster-rotse: witgekalkte mure, rietpergola en kusfynbos"
+        },
+        {
+          "image": "src/assets/img/paternoster-rocks-house-street.jpg",
+          "alt": "Straataansig van die huis op die Paternoster-rotse met sy gebeeldhoude wit skoorsteen"
+        },
+        {
+          "image": "src/assets/img/paternoster-rocks-house-living-room.jpg",
+          "alt": "Woonkamer by die huis op die Paternoster-rotse met 'n gekombineerde dakvenster en skoorsteen oor 'n geboë kaggel"
+        },
+        {
+          "image": "src/assets/img/paternoster-rocks-house-window-stone-column.jpg",
+          "alt": "Diep venster by die huis op die Paternoster-rotse wat 'n klippilaar en die see daaragter omraam"
+        },
+        {
+          "image": "src/assets/img/paternoster-rocks-house-window-light.jpg",
+          "alt": "Venster geplaas vir lig en uitsig, die huis op die Paternoster-rotse"
+        },
+        {
+          "image": "src/assets/img/paternoster-rocks-house-bathroom.jpg",
+          "alt": "Hoofbadkamer by die huis op die Paternoster-rotse met vrystaande bad en klipmure"
+        },
+        {
+          "image": "src/assets/img/paternoster-rocks-house-shower.jpg",
+          "alt": "Klipbeklede stort by die huis op die Paternoster-rotse"
+        }
+      ]
+    },
+    {
+      "id": "stellenbosch-forest-house",
+      "category": "residential",
+      "language": "af",
+      "name": "Stellenbosch-huis in die bos",
+      "place": "Stellenbosch",
+      "year": "2019",
+      "credit": "Alvin Roon",
+      "summary": "Die ou drievlak-A-raamhuis is verander en ’n nuwe vleuel oor die helling van 30 grade gebou — nou ’n huis met agt slaapkamers.",
+      "featured": true,
+      "photos": [
+        {
+          "image": "src/assets/img/stellenbosch-forest-house-living-room.jpg",
+          "alt": "Dubbelvolume-woonkamer by die Stellenbosch-huis in die bos met hangende kaggel en houtplafon"
+        },
+        {
+          "image": "src/assets/img/stellenbosch-forest-house-exterior.jpg",
+          "alt": "Die Stellenbosch-huis in die bos: klip, pleister en staal wat teen 'n beboste helling afsak"
+        },
+        {
+          "image": "src/assets/img/stellenbosch-forest-house-glass-wing.jpg",
+          "alt": "Glasvleuel van die Stellenbosch-huis in die bos tussen bloekombome"
+        },
+        {
+          "image": "src/assets/img/stellenbosch-forest-house-pool-deck.jpg",
+          "alt": "Ronde swembad en houtdek by die Stellenbosch-huis in die bos"
+        },
+        {
+          "image": "src/assets/img/stellenbosch-forest-house-lived-in.jpg",
+          "alt": "Die Stellenbosch-huis in die bos in gebruik: sonneblomme, rusbank en die glasmuur na die bome"
+        },
+        {
+          "image": "src/assets/img/stellenbosch-forest-house-fireplace.jpg",
+          "alt": "Hangende staalkaggel by die Stellenbosch-huis in die bos, van bo gesien"
+        },
+        {
+          "image": "src/assets/img/stellenbosch-forest-house-stair.jpg",
+          "alt": "Betontrap en staalbalustrade binne die Stellenbosch-huis in die bos"
+        },
+        {
+          "image": "src/assets/img/stellenbosch-forest-house-gable-screen.jpg",
+          "alt": "Geperforeerde staalgewelskerm by die Stellenbosch-huis in die bos"
+        },
+        {
+          "image": "src/assets/img/stellenbosch-forest-house-gallery.jpg",
+          "alt": "Woonarea gesien vanaf die boonste galery by die Stellenbosch-huis in die bos"
+        },
+        {
+          "image": "src/assets/img/stellenbosch-forest-house-kitchen.jpg",
+          "alt": "Gesinskombuis by die Stellenbosch-huis in die bos met pizza-oond en blougroen teëls"
+        },
+        {
+          "image": "src/assets/img/stellenbosch-forest-house-bathroom.jpg",
+          "alt": "Badkamer met gebeeldhoude wasbak by die Stellenbosch-huis in die bos"
+        }
+      ]
+    },
+    {
+      "id": "paternoster-fisherman-house",
+      "category": "residential",
+      "language": "af",
+      "name": "Paternoster-vissermanshuis",
+      "place": "Paternoster",
+      "year": "2012",
+      "credit": "Alvin Roon",
+      "summary": "Die ou klipgebou aangebou, ontwerp met Paternoster-eienskappe: dik mure en sinkplaat.",
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/paternoster-fisherman-house-sketch.jpg",
+          "alt": "Skets van die Paternoster-vissermanshuis"
+        }
+      ]
+    },
+    {
+      "id": "typical-paternoster",
+      "category": "residential",
+      "language": "en",
+      "name": "Typical Paternoster",
+      "place": "Paternoster",
+      "year": "2008 · 2011",
+      "credit": "Alvin Roon",
+      "summary": "Every house designed by our office fulfils the client’s specific requirements, but in such a manner that the Paternoster character is maintained.",
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/paternoster-house-gable.jpg",
+          "alt": "Whitewashed house with pergola and garage, Paternoster"
+        },
+        {
+          "image": "src/assets/img/paternoster-house-street.jpg",
+          "alt": "Whitewashed gables on a Paternoster street"
+        }
+      ]
+    },
+    {
+      "id": "jacobsbaai-retirement-village",
+      "category": "residential",
+      "language": "en",
+      "name": "Retirement village",
+      "place": "Jacobsbaai",
+      "year": "2007",
+      "credit": "Alvin Roon",
+      "summary": "A site plan for a retirement village on the West Coast at Jacobsbaai.",
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/jacobsbaai-retirement-village.jpg",
+          "alt": "Site sketch of the Jacobsbaai retirement village"
+        }
+      ]
+    },
+    {
+      "id": "old-fishery-managers-house",
+      "category": "residential",
+      "language": "af",
+      "name": "Ou vissery-bestuurder se huis",
+      "place": "Paternoster",
+      "year": "2006",
+      "credit": "Alvin Roon",
+      "summary": "’n Ou kliphuis langs die Paternoster-waterkant, omgebou om aan nuwe vereistes te voldoen.",
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/old-fishery-managers-house-thatch.jpg",
+          "alt": "Grasdak en wit mure van die ou vissery-bestuurder se huis"
+        },
+        {
+          "image": "src/assets/img/old-fishery-managers-house-entrance.jpg",
+          "alt": "Ingang van die ou vissery-bestuurder se huis, Paternoster"
+        },
+        {
+          "image": "src/assets/img/old-fishery-managers-house-sketch.jpg",
+          "alt": "Skets van die ou vissery-bestuurder se huis, Paternoster"
+        }
+      ]
+    },
+    {
+      "id": "oubaai-village",
+      "category": "residential",
+      "language": "en",
+      "name": "Oubaai Village",
+      "place": "Oubaai Golf Estate, Herolds Bay",
+      "year": "2003",
+      "credit": "Oubaai Consortium Architects",
+      "summary": "Four independent practices working toward one village character on the Garden Route.",
+      "body": [
+        "Part of the Oubaai Consortium Architects: Waterston Weyer Roon, Quadtrisir, GP Greeff, and Brink, Stokes and Moolman designed the village together, aiming for a single, coherent character."
+      ],
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/oubaai-village-houses.jpg",
+          "alt": "Houses at Oubaai Village near Herolds Bay"
+        },
+        {
+          "image": "src/assets/img/oubaai-village-terraces.jpg",
+          "alt": "Terraced homes at Oubaai Village"
+        }
+      ]
+    },
+    {
+      "id": "house-on-woodhill-fairways",
+      "category": "residential",
+      "language": "en",
+      "name": "House on Woodhill Fairways",
+      "place": "Pretoria",
+      "year": "2002",
+      "credit": "Waterston Weyer Roon Architects",
+      "summary": "Using views over the fairways to the west, while letting in sun through clerestory windows under triangular floating roofs.",
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/woodhill-fairways-house-steps.jpg",
+          "alt": "Brick entrance steps of the house on Woodhill Fairways"
+        },
+        {
+          "image": "src/assets/img/woodhill-fairways-house-roofs.jpg",
+          "alt": "Roofs of the house on Woodhill Fairways"
+        },
+        {
+          "image": "src/assets/img/woodhill-fairways-house-sketch.jpg",
+          "alt": "Sketch of the house on Woodhill Fairways, Pretoria"
+        }
+      ]
+    },
+    {
+      "id": "house-on-the-garden-route",
+      "category": "residential",
+      "language": "af",
+      "name": "Huis in die Tuinroete",
+      "place": "Nature’s Valley",
+      "year": "1998",
+      "credit": "Alvin Roon",
+      "summary": "Hout en beton in die Nature’s Valley-bos — beplan, maar nie gebou nie.",
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/natures-valley-proposal.jpg",
+          "alt": "Skets van die beplande huis in Nature's Valley, in die Tuinroete"
+        }
+      ]
+    },
+    {
+      "id": "bushveld-on-the-highveld",
+      "category": "residential",
+      "language": "af",
+      "name": "Bosveld op die Hoëveld",
+      "place": "Witbank",
+      "year": "1994",
+      "credit": "Waterston Weyer Roon Architects",
+      "summary": "’n Kompleks van vier individuele huise in Witbank.",
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/klein-bosveld-witbank.jpg",
+          "alt": "Skets van die Klein Bosveld-ontwikkeling, Witbank"
+        }
+      ]
+    },
+    {
+      "id": "randjiesfontein-house",
+      "category": "residential",
+      "language": "en",
+      "name": "Randjiesfontein House",
+      "place": "Randjesfontein",
+      "year": "1988",
+      "credit": "Roon en Henkel Architects",
+      "summary": "Blending the green surroundings with comfortable living.",
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/randjiesfontein-house-garden.jpg",
+          "alt": "Randjiesfontein house: brick, glass and garden"
+        },
+        {
+          "image": "src/assets/img/randjiesfontein-house-lawn.jpg",
+          "alt": "The Randjiesfontein house from the lawn"
+        }
+      ]
+    },
+    {
+      "id": "house-in-north-west",
+      "category": "residential",
+      "language": "en",
+      "name": "House in North West",
+      "place": "Mafikeng",
+      "year": "1987",
+      "credit": "Roon en Henkel Architects",
+      "summary": "Concrete, brick, timber and thatch on the edge of old Boer War trenches.",
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/north-west-house.jpg",
+          "alt": "House in North West under construction, Mafikeng, 1987"
+        },
+        {
+          "image": "src/assets/img/north-west-house-roof.jpg",
+          "alt": "Roof structure of the house in North West, Mafikeng"
+        }
+      ]
+    },
+    {
+      "id": "pretoria-houses",
+      "category": "residential",
+      "language": "af",
+      "name": "Pretoria-huise",
+      "place": "Pretoria",
+      "year": "1981",
+      "credit": "Alvin Roon Argitek",
+      "summary": "Twee van die eerste huise uit Alvin Roon se kantoor.",
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/pretoria-house-stairs.jpg",
+          "alt": "Een van die eerste Pretoria-huise, 1981"
+        },
+        {
+          "image": "src/assets/img/pretoria-house-courtyard.jpg",
+          "alt": "Tuinbinnehof van een van die eerste Pretoria-huise"
+        }
+      ]
+    },
+    {
+      "id": "paternoster-brewery",
+      "category": "commercial",
+      "language": "en",
+      "name": "Paternoster Brewery",
+      "place": "Paternoster",
+      "year": "2019",
+      "credit": "Alvin Roon",
+      "summary": "A brewery and tasting room in a West Coast barn, with thick whitewashed walls and corrugated sheeting finishes.",
+      "status": "A mezzanine inside and four tourist cottages are still to be built.",
+      "featured": true,
+      "photos": [
+        {
+          "image": "src/assets/img/paternoster-brewery-exterior.jpg",
+          "alt": "Paternoster Brewery: dark corrugated gable above whitewashed walls and fynbos"
+        },
+        {
+          "image": "src/assets/img/paternoster-brewery-silo.jpg",
+          "alt": "Paternoster Brewery with its dark gable and round white silo"
+        },
+        {
+          "image": "src/assets/img/paternoster-brewery-tasting-room.jpg",
+          "alt": "Tasting room of the Paternoster Brewery under a steel and timber roof"
+        },
+        {
+          "image": "src/assets/img/paternoster-brewery-bar.jpg",
+          "alt": "Curved bar counter in the Paternoster Brewery"
+        },
+        {
+          "image": "src/assets/img/paternoster-brewery-interior.jpg",
+          "alt": "Brewery interior with timber counter and the brewhouse behind glass"
+        },
+        {
+          "image": "src/assets/img/paternoster-brewery-front.jpg",
+          "alt": "Front of the Paternoster Brewery with pergola and timber doors"
+        },
+        {
+          "image": "src/assets/img/paternoster-brewery-lounge.jpg",
+          "alt": "Lounge with yellow banquette and green chairs, Paternoster Brewery"
+        },
+        {
+          "image": "src/assets/img/paternoster-brewery-tasting.jpg",
+          "alt": "Alvin Roon at the first tasting in the finished brewery"
+        }
+      ]
+    },
+    {
+      "id": "jacobsbaai-business-centre",
+      "category": "commercial",
+      "language": "af",
+      "name": "Jacobsbaai-besigheidsentrum",
+      "place": "Jacobsbaai",
+      "year": "2012",
+      "credit": "Alvin Roon",
+      "summary": "’n Besigheidsentrum vir die Weskus-dorp Jacobsbaai, begin in 2012.",
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/jacobsbaai-business-centre-sketch.jpg",
+          "alt": "Sketse van die Jacobsbaai-besigheidsentrum"
+        },
+        {
+          "image": "src/assets/img/jacobsbaai-business-centre-gable.jpg",
+          "alt": "Gewelmuur van die Jacobsbaai-besigheidsentrum tydens konstruksie"
+        }
+      ]
+    },
+    {
+      "id": "ist-office-development",
+      "category": "commercial",
+      "language": "en",
+      "name": "IST Office Development",
+      "place": "N1 highway, Pretoria",
+      "year": "2003",
+      "credit": "Waterston Weyer Roon Architects",
+      "summary": "One of the most technically innovative development firms of the 1980s and 1990s had to be shelved — and this extension proposal next to the N1 with it.",
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/ist-green-office-proposal.jpg",
+          "alt": "Proposal sketch for the IST Green office development beside the N1, Pretoria"
+        }
+      ]
+    },
+    {
+      "id": "national-cultural-history-museum",
+      "category": "commercial",
+      "language": "en",
+      "name": "National Cultural History Museum",
+      "place": "Pretoria",
+      "year": "2000",
+      "credit": "Waterston Weyer Roon Architects with KWP Architects",
+      "summary": "The former Mint building converted into the National Cultural History Museum, with a barrel-vaulted entrance between the office block and the combined storerooms and exhibition areas.",
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/national-cultural-history-museum-canopy.jpg",
+          "alt": "Arched glass canopy of the National Cultural History Museum, Pretoria"
+        },
+        {
+          "image": "src/assets/img/national-cultural-history-museum-mural.jpg",
+          "alt": "Ndebele-patterned panels under the museum canopy"
+        }
+      ]
+    },
+    {
+      "id": "roodeplaat-research-laboratories",
+      "category": "commercial",
+      "language": "af",
+      "name": "Roodeplaat-navorsingslaboratoriums",
+      "place": "Naby Pretoria",
+      "year": "1984",
+      "credit": "Roon en Henkel Architects",
+      "summary": "Omvattende eksperimentele ontwikkeling met ’n politieke nadraai.",
+      "featured": false,
+      "photos": [
+        {
+          "image": "src/assets/img/roodeplaat-research-laboratories.jpg",
+          "alt": "Roodeplaat-navorsingslaboratoriums tydens konstruksie, 1984"
+        },
+        {
+          "image": "src/assets/img/roodeplaat-research-laboratories-brick.jpg",
+          "alt": "Baksteen en rooi staal by die Roodeplaat-navorsingslaboratoriums"
+        }
+      ]
+    }
+  ]
+}

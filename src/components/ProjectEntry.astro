@@ -29,7 +29,7 @@ const num = String(n).padStart(2, '0');
       <span class="entry__num label" aria-hidden="true">{num}</span>
       <h2 id={`${p.id}-h`} class="display entry__h">{p.name[L]}</h2>
       <dl class="entry__meta">
-        <div><dt class="label">{UI.place[L]}</dt><dd>{p.place[L]}</dd></div>
+        {p.place[L] && <div><dt class="label">{UI.place[L]}</dt><dd>{p.place[L]}</dd></div>}
         {p.year && <div><dt class="label">{UI.year[L]}</dt><dd>{p.year}</dd></div>}
         <div><dt class="label">{UI.architect[L]}</dt><dd>{p.credit}</dd></div>
       </dl>

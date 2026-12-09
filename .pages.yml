@@ -1,0 +1,65 @@
+# Editing page for the Roon Architects website (Pages CMS, https://app.pagescms.org).
+# Each "Save" there updates content/projects.json or adds a photo to
+# src/assets/img/, and the website republishes itself a few minutes later.
+# Labels are in Afrikaans for Alvin.
+
+media:
+  - name: photos
+    label: Foto's
+    input: src/assets/img
+    output: src/assets/img
+    categories: [image]
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+
+content:
+  - name: projects
+    label: Projekte
+    type: file
+    path: content/projects.json
+    format: json
+    fields:
+      - name: projects
+        label: Projekte
+        description: "Elke projek verskyn op sy eie bladsy (Huise, Sport & ontspanning of Handel) in die volgorde hier. Sleep om die volgorde te verander. 'n Projek word net gewys as dit 'n naam en minstens een foto het."
+        type: object
+        list: {collapsible: {collapsed: true, summary: "{name}"}}
+        fields:
+          - {name: id, type: string, hidden: true}
+          - name: category
+            label: Bladsy
+            type: select
+            required: true
+            default: residential
+            options:
+              values:
+                - {name: residential, label: Huise}
+                - {name: sports, label: Sport & ontspanning}
+                - {name: commercial, label: Handel & instellings}
+          - name: language
+            label: Taal
+            description: "Die taal waarin u hierdie projek skryf. Die klein skrif (Plek, Jaar, Argitek) volg dieselfde taal."
+            type: select
+            required: true
+            default: af
+            options:
+              values:
+                - {name: af, label: Afrikaans}
+                - {name: en, label: English}
+          - {name: name, label: Naam, description: "Bv. Buffelsbaai-huis. Gebruik nie die kliënt se naam nie.", type: string, required: true}
+          - {name: place, label: Plek, description: "Bv. Paternoster", type: string}
+          - {name: year, label: Jaar, description: "Bv. 2024, of 2008 · 2011. Los oop as u nie die jaar wil wys nie.", type: string}
+          - {name: credit, label: Argitek, description: "Die firma waaronder dit ontwerp is, bv. Alvin Roon.", type: string, default: Alvin Roon}
+          - {name: summary, label: Beskrywing, description: "Die hoofbeskrywing, in groot skrif.", type: text}
+          - {name: body, label: Meer paragrawe, description: "Opsioneel: verdere paragrawe in kleiner skrif.", type: text, list: true}
+          - {name: status, label: Stand van die werk, description: "Opsioneel, in skuinsskrif, bv. 'Nog in aanbou'.", type: string}
+          - {name: awards, label: Toekennings, description: "Opsioneel: een toekenning per reël.", type: string, list: true}
+          - {name: featured, label: Wys op die tuisblad, description: "Die projekte wat hier aangeskakel is, word op die tuisblad uitgelig. Drie of vier werk die beste.", type: boolean}
+          - name: photos
+            label: Foto's
+            description: "Die eerste foto is die hoof-foto. Met vier of meer foto's kry die projek 'n groot foto bo-aan en 'n galery. Sleep om die volgorde te verander."
+            type: object
+            list: {min: 1, collapsible: {collapsed: true, summary: "{alt}"}}
+            fields:
+              - {name: image, label: Foto, type: image, options: {media: photos}}
+              - {name: alt, label: Foto-beskrywing, description: "Beskryf kortliks wat op die foto is, vir Google en vir mense wat dit nie kan sien nie.", type: string}
