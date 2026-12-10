@@ -28,8 +28,10 @@ A Google Business Profile for the Paternoster address helps local search most of
 ## Editing (for Alvin)
 
 Alvin edits the projects himself on the editing page at https://app.pagescms.org (set up in `.pages.yml`,
-labels in Afrikaans). He signs in with his own GitHub account, which needs to be a collaborator on this
-repository. Every save commits to `main`, and the site republishes itself a few minutes later.
+labels in Afrikaans). He is invited by email (alvin.roon@gmail.com) under **Collaborators** in Pages CMS and
+signs in with an emailed link, so he needs no GitHub account. Invitations expire after 24 hours; send a new one
+from the same page if needed. The Pages CMS GitHub App must have access to this repository. Every save commits
+to `main`, and the site republishes itself a few minutes later.
 
 - **Projects** (name, place, year, firm, description, extra paragraphs, awards, photos, featured on the home page):
   `content/projects.json`, one list, shown on each category page in that order.
