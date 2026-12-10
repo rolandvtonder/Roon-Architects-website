@@ -1,6 +1,6 @@
 # Roon Architects — website
 
-Bilingual (English / Afrikaans) static site for Roon Argitekte, Paternoster.
+Mixed English / Afrikaans static site for Roon Argitekte, Paternoster.
 Built with Astro + Tailwind v4 + Lenis. Every page is real HTML, so it is fast and fully indexable.
 
 ## Run it
@@ -14,9 +14,15 @@ npm run preview    # serve dist/ locally
 
 ## Publish
 
-Upload the contents of `dist/` to any static host (Netlify, Vercel, Cloudflare Pages, or cPanel `public_html`), then point
-`roonargitektearchitects.com` at it. After launch, add the site to Google Search Console and submit
-`https://www.roonargitektearchitects.com/sitemap.xml`. A Google Business Profile for the Paternoster address helps local search most of all.
+Hosted on **Cloudflare Pages**, connected to this GitHub repository: every push to `main` (including every save on
+the editing page) builds and publishes the site at https://www.roonargitektearchitects.com.
+
+Cloudflare Pages project settings: framework preset **Astro**, build command `npm run build`, output directory `dist`.
+No environment variables are needed (the Node version comes from `.node-version`). `public/_headers` keeps the
+`*.pages.dev` test address out of Google and sets long caching for built files.
+
+After launch: add the site to Google Search Console and submit `https://www.roonargitektearchitects.com/sitemap.xml`.
+A Google Business Profile for the Paternoster address helps local search most of all.
 
 ## Editing (for Alvin)
 
