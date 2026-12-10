@@ -18,8 +18,9 @@ Hosted on **Cloudflare Pages**, connected to this GitHub repository: every push 
 the editing page) builds and publishes the site at https://www.roonargitektearchitects.com.
 
 Cloudflare Pages project settings: framework preset **Astro**, build command `npm run build`, output directory `dist`.
+If it is set up as a Cloudflare Worker instead, `wrangler.jsonc` serves `dist/` as static files (deploy command `npx wrangler deploy`).
 No environment variables are needed (the Node version comes from `.node-version`). `public/_headers` keeps the
-`*.pages.dev` test address out of Google and sets long caching for built files.
+`*.pages.dev` / `*.workers.dev` test addresses out of Google and sets long caching for built files.
 
 After launch: add the site to Google Search Console and submit `https://www.roonargitektearchitects.com/sitemap.xml`.
 A Google Business Profile for the Paternoster address helps local search most of all.

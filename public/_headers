@@ -1,8 +1,11 @@
 # Cloudflare Pages response headers.
 
-# Keep the Cloudflare test address (*.pages.dev) out of Google: the real
+# Keep the Cloudflare test addresses (*.pages.dev, *.workers.dev) out of Google: the real
 # address is www.roonargitektearchitects.com.
 https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:worker.:account.workers.dev/*
   X-Robots-Tag: noindex
 
 # Built CSS, JS and images have a content hash in their name: cache for a year.
