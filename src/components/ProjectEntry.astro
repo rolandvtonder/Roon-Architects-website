@@ -6,8 +6,11 @@
  * deep-link to it. A project Alvin captioned in Afrikaans is shown wholly in
  * Afrikaans — labels, photo captions and all — even on an English page.
  */
+import { getImage } from 'astro:assets';
 import Img from './Img.astro';
+import Icon from './Icon.astro';
 import Gallery from './Gallery.astro';
+import { photo } from '../data/images';
 import { langAttr, say, type Project } from '../data/projects';
 import type { Lang } from '../i18n/routes';
 import { UI } from '../i18n/ui';
@@ -17,11 +20,28 @@ const L = say(p, lang);
 const major = p.images.length >= 4;
 const [lead, ...rest] = p.images;
 const num = String(n).padStart(2, '0');
+// The lead photo opens the viewer too, as the first photo of this project.
+const leadPhoto = major ? photo(lead) : null;
+const leadBig = leadPhoto
+  ? await getImage({ src: leadPhoto.src, width: Math.min(2000, leadPhoto.src.width), format: 'webp', quality: 80 })
+  : null;
 ---
 <article id={p.id} class:list={['entry', { major }]} aria-labelledby={`${p.id}-h`} lang={langAttr(p, lang)}>
   {major && (
     <div class="entry__lead" data-reveal="wipe">
-      <Img k={lead} lang={L} sizes="(min-width: 1400px) 1300px, 100vw" />
+      <button
+        type="button"
+        class="entry__leadbtn"
+        data-lb-group={p.id}
+        data-lb-src={leadBig!.src}
+        data-lb-w={leadBig!.attributes.width}
+        data-lb-h={leadBig!.attributes.height}
+        data-lb-alt={leadPhoto!.alt[L]}
+        aria-label={`${UI.enlarge[L]}: ${leadPhoto!.alt[L]}`}
+      >
+        <Img k={lead} lang={L} sizes="(min-width: 1400px) 1300px, 100vw" decorative />
+        <span class="entry__zoom" aria-hidden="true"><Icon name="expand" size={16} /></span>
+      </button>
     </div>
   )}
   <div class="entry__body">
@@ -60,7 +80,11 @@ const num = String(n).padStart(2, '0');
   .entry { padding-block: clamp(3rem, 7vw, 6rem); border-top: 1px solid rgb(11 22 29 / 0.12); }
   .entry:first-child { border-top: 0; }
   .entry__lead { border-radius: 22px; overflow: hidden; margin-bottom: clamp(2rem, 4vw, 3.5rem); }
-  .entry__lead :global(img) { width: 100%; aspect-ratio: 16 / 8; object-fit: cover; display: block; }
+  .entry__lead :global(img) { width: 100%; aspect-ratio: 16 / 8; object-fit: cover; display: block; transition: transform 0.8s var(--ease-silk); }
+  .entry__leadbtn { position: relative; display: block; width: 100%; cursor: zoom-in; }
+  .entry__leadbtn:hover :global(img) { transform: scale(1.02); }
+  .entry__zoom { position: absolute; right: 1rem; top: 1rem; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: rgb(255 255 255 / 0.85); color: var(--color-ink); opacity: 0; transition: opacity 0.3s; }
+  .entry__leadbtn:hover .entry__zoom, .entry__leadbtn:focus-visible .entry__zoom { opacity: 1; }
   .entry__body { display: grid; gap: 2rem 4rem; grid-template-columns: minmax(0, 1fr); }
   @media (min-width: 900px) {
     .entry__body { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }

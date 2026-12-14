@@ -33,7 +33,8 @@ const { lang } = Astro.props;
   .lb::backdrop { background: rgb(6 12 16 / 0.8); }
   .lb[open] { display: grid; place-items: center; }
   .lb__fig { display: grid; gap: 1rem; justify-items: center; padding: 4.5rem 1rem 1.5rem; max-width: 100%; }
-  .lb__fig img { max-width: min(92vw, 1600px); max-height: calc(100dvh - 10rem); width: auto; height: auto; object-fit: contain; }
+  /* Fill the screen: small photos are scaled up to fit, never shown at their tiny native size. */
+  .lb__fig img { width: min(92vw, 1600px); height: calc(100dvh - 10rem); max-width: none; object-fit: contain; }
   .lb__fig figcaption { display: flex; gap: 1.5rem; align-items: baseline; max-width: 60rem; font-size: 0.9rem; color: rgb(255 255 255 / 0.78); text-align: center; }
   .lb__btn { position: absolute; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: rgb(255 255 255 / 0.12); color: #fff; cursor: pointer; transition: background-color 0.2s; }
   .lb__btn:hover { background: rgb(255 255 255 / 0.24); }
@@ -42,5 +43,8 @@ const { lang } = Astro.props;
   .lb__next { right: 1rem; top: 50%; translate: 0 -50%; }
   @media (max-width: 640px) {
     .lb__prev, .lb__next { top: auto; bottom: 1rem; translate: none; }
+    /* Leave room under the caption for the arrow buttons. */
+    .lb__fig { padding-bottom: 5rem; }
+    .lb__fig img { height: calc(100dvh - 15rem); }
   }
 </style>
